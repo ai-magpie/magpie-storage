@@ -1,0 +1,23 @@
+/* 打印：无论主题一律白纸黑字；组件级打印随各自 @utility */
+
+@page {
+  margin: 14mm 12mm;
+}
+
+@media print {
+  /* 重复 :root 提升特异性，压过深色兜底 */
+  :root:root:root {
+    color-scheme: light;
+    --color-bg: #fff;
+    --color-surface: #fff;
+    --color-ink: #000;
+    --color-ink-2: #333;
+    --color-ink-3: #444;
+    --color-line: #ccc;
+    --color-line-2: #bbb;
+    --color-field-line: #000;
+    --color-accent: #000;
+    --color-accent-soft: transparent;
+    --shadow-card: none;
+  }
+}

@@ -1,0 +1,54 @@
+---
+import LogoMark from "./LogoMark.astro";
+import { t } from "../lib/i18n.ts";
+
+/**
+ * 极简页脚：左 LOGO + 签名句，右 © / 仓库 / MIT；
+ * 计数与日期不放这里（hero 与目录已各有一份）。
+ */
+interface Props {
+  siteName: string;
+  repoUrl: string;
+  repo: string;
+  license: string;
+  /** 默认分支：LICENSE 直链跟着它走，默认分支改名只需改 config.json */
+  branch: string;
+  /** 版权年：页面从配置的更新日期传入，渲染层不读时钟 */
+  year?: number;
+}
+
+const { siteName, repoUrl, repo, license, branch, year } = Astro.props;
+
+/* 语言签名句，与 hero 的描述分工 */
+const SIGNATURE = t("footer.signature");
+---
+
+<footer class="border-t border-line print:hidden">
+  <div class="page-wrap pt-6 pb-[calc(64px+env(safe-area-inset-bottom))] max-phone:pb-[calc(60px+env(safe-area-inset-bottom))] wide:pb-10">
+    <div class="flex items-center justify-between gap-x-8 gap-y-3.5 max-phone:flex-col max-phone:items-center max-phone:text-center">
+      <div class="flex min-w-0 items-center gap-x-3 max-phone:flex-col max-phone:gap-y-1.5">
+        <span class="flex flex-none items-center gap-2 text-note font-semibold text-ink">
+          <LogoMark class="size-4" />
+          <span translate="no">{siteName}</span>
+        </span>
+        <span class="h-3.5 w-px flex-none bg-line-2 max-phone:hidden" aria-hidden="true"></span>
+        <p class="m-0 truncate text-note text-ink-3 max-phone:whitespace-normal" lang="en">
+          {SIGNATURE}
+        </p>
+      </div>
+      <div class="flex flex-none flex-wrap items-center justify-center gap-x-5 gap-y-2">
+        {year && <span class="font-mono text-meta text-ink-3">© {year}</span>}
+        <nav class="flex items-center gap-5" aria-label={t("footer.links")}>
+          <a class="text-link" href={repoUrl} aria-label={t("footer.repo", { repo })}>
+            {repo}
+          </a>
+          {/* LICENSE 直链跟随 site.branch：默认分支改名只改 config.json。 */}
+          <a class="text-link" href={`${repoUrl}/blob/${branch}/LICENSE`}>
+            {license}
+          </a>
+        </nav>
+      </div>
+    </div>
+    <p class="m-0 mt-4 text-meta text-ink-3 max-phone:text-center">{t("footer.disclaimer")}</p>
+  </div>
+</footer>

@@ -1,0 +1,69 @@
+---
+import {
+  fullSiteLabel,
+  hostOf,
+  hueOf,
+  initialOf,
+  labelOf,
+  siteOf
+} from "../../scripts/lib/site.ts";
+import { t } from "../lib/i18n.ts";
+
+interface Item {
+  name: string;
+  url: string;
+  description: string;
+}
+
+interface Props {
+  item: Item;
+  sectionTitle: string;
+}
+
+const { item, sectionTitle } = Astro.props;
+
+const host = hostOf(item.url);
+const site = siteOf(item.url);
+const withHost = host !== "" && host !== site;
+const hue = hueOf(item.name);
+const siteLabel = labelOf(item.url);
+const siteTitle = fullSiteLabel(item.url);
+
+/* 名称截断时 title 给全名；data-search 带上站点列 owner/repo，否则搜不到 */
+---
+
+<li class="row-item">
+  <a
+    data-row
+    class="row-link"
+    href={item.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-search={`${item.name} ${item.description} ${host} ${siteTitle} ${sectionTitle}`.toLowerCase()}
+  >
+    <span class={`row-mark mg-h${hue}`} aria-hidden="true">
+      {initialOf(item.name)}
+    </span>
+    <span data-row-name class="row-name" title={item.name}>
+      {item.name}
+    </span>
+    <span data-row-desc class="row-desc">
+      {item.description}
+    </span>
+    <span data-row-site class="row-site" title={siteTitle}>
+      {siteLabel}
+    </span>
+    <svg
+      data-row-arrow
+      class="row-arrow"
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      aria-hidden="true"
+    >
+      <path d="M4.5 11.5 11.5 4.5M6.2 4.5h5.3v5.3" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    <span class="sr-only">{withHost ? t("row.newTabHost", { host }) : t("row.newTab")}</span>
+  </a>
+</li>

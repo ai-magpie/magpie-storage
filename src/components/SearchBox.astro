@@ -1,0 +1,64 @@
+---
+import { t } from "../lib/i18n.ts";
+
+/** 站内搜索框：外观；行为在 search.ts，布局由调用方 class 传入 */
+interface Props {
+  count: number;
+  class?: string;
+}
+
+const { count, class: className } = Astro.props;
+---
+
+<search
+  data-search-box
+  aria-label={t("search.label")}
+  class:list={[
+    "group/search flex items-center rounded-btn border border-line bg-surface transition-[border-color] duration-150 focus-within:border-accent focus-within:outline-2 focus-within:outline-accent focus-within:outline-offset-1 forced-colors:border-[ButtonBorder]",
+    className
+  ]}
+>
+  <svg
+    class="ml-2 size-(--size-icon-sm) shrink-0 text-ink-3"
+    viewBox="0 0 16 16"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.5"
+    aria-hidden="true"
+  >
+    <circle cx="7" cy="7" r="4.4" />
+    <path d="m10.4 10.4 3 3" stroke-linecap="round" />
+  </svg>
+  <label class="sr-only" for="q">
+    {t("search.inputLabel")}
+  </label>
+  {/* 不挂 aria-controls="main"：结果是原地过滤，#main 不是 live region，
+      读屏不会因 aria-controls 播报任何变化；结果计数/空态已由 data-sr-status 播报。 */}
+  <input
+    data-search-input
+    id="q"
+    name="q"
+    class="h-full min-w-0 flex-1 appearance-none border-0 bg-transparent px-1.5 text-note text-ink outline-none caret-accent placeholder:text-ink-3 [&::-webkit-search-cancel-button]:hidden max-phone:text-base forced-colors:focus-visible:outline-2 forced-colors:focus-visible:outline-[Highlight] forced-colors:focus-visible:-outline-offset-3"
+    type="search"
+    placeholder={t("search.placeholder", { count })}
+    autocomplete="off"
+    spellcheck="false"
+    aria-keyshortcuts="/"
+    enterkeyhint="search"
+  />
+  <button
+    class="relative grid size-6 mr-1.5 place-items-center rounded-full bg-transparent text-base leading-none text-ink-3 hover:bg-hover hover:text-ink active:scale-[0.94] active:duration-[60ms] no-tap-highlight after:absolute after:inset-x-0 after:-inset-y-2.5 focus-ring"
+    data-search-clear
+    type="button"
+    aria-label={t("search.clear")}
+    hidden
+  >
+    ×
+  </button>
+  <kbd
+    class="mr-1.5 rounded-sm border border-line-2 bg-bg px-1.5 py-px text-meta leading-4 text-ink-3 group-focus-within/search:hidden group-data-[value=true]/search:hidden hoverless:hidden max-tiny:hidden"
+    aria-hidden="true"
+  >
+    /
+  </kbd>
+</search>

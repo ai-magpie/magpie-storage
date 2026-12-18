@@ -1,0 +1,40 @@
+---
+import Head from "../components/Head.astro";
+import { themeBootScript } from "../lib/theme-boot.ts";
+import { PRODUCTION_CSP } from "../lib/csp.ts";
+import { BRAND, SITE } from "../lib/config.ts";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  siteName: string;
+  jsonLd?: string;
+}
+
+const { title, description, canonical, siteName, jsonLd } = Astro.props;
+
+/* 首屏前确定主题：内联执行，避免深色偏好用户看到闪白。CSP 哈希由构建后处理注入。 */
+const boot = themeBootScript();
+
+/* dev 不注入 CSP：HMR、样式热更新、dev toolbar 都会被拦 */
+const csp = import.meta.env.PROD ? PRODUCTION_CSP : null;
+---
+
+<html lang={SITE.locale}>
+  <Head
+    title={title}
+    description={description}
+    canonical={canonical}
+    siteName={siteName}
+    csp={csp}
+    iconHref={BRAND.favicon}
+    jsonLd={jsonLd}
+  >
+    <script is:inline set:html={boot} />
+  </Head>
+  <body class="bg-bg font-sans text-base leading-[1.6] text-ink antialiased selection:bg-accent-soft [text-rendering:optimizeLegibility]">
+    <slot />
+  </body>
+</html>

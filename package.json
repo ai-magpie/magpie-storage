@@ -1,0 +1,48 @@
+{
+  "name": "magpie",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A curated list of AI tools and resources, generated from data/.",
+  "type": "module",
+  "license": "MIT",
+  "author": "zhycn",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ai-magpie/magpie.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ai-magpie/magpie/issues"
+  },
+  "engines": {
+    "node": ">=22.23.4",
+    "npm": ">=10"
+  },
+  "packageManager": "npm@11.20.0",
+  "scripts": {
+    "dev": "node scripts/sync-brand.ts && astro dev",
+    "init": "node scripts/init.ts",
+    "build": "node scripts/build.ts",
+    "site": "node scripts/validate.ts && node scripts/sync-brand.ts && astro build",
+    "preview": "npm run site && node scripts/serve.ts",
+    "validate": "node scripts/validate.ts",
+    "check": "node scripts/validate.ts && node scripts/build.ts --check",
+    "check:dist": "node scripts/check-dist.ts",
+    "check:astro": "astro check",
+    "check:all": "prettier --check . && node scripts/build.ts --check && node scripts/sync-brand.ts --check && npm run site && npm run check:dist && npm run check:astro && node --test",
+    "check:links": "node scripts/check-links.ts",
+    "test": "node --test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "sync:brand": "node scripts/sync-brand.ts"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "astro": "^7.4.13",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}

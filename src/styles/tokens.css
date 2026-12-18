@@ -1,0 +1,170 @@
+/* 设计 token（唯一数值来源）；机制见 base / utilities / components。
+   例外：品牌色 --color-bg / --color-accent 由 config.json 的 brand 生成
+   （见 theme.generated.css），本文件不再手写，避免两处漂移。 */
+@import "./theme.generated.css";
+
+@theme {
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC",
+    "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --color-surface: #ffffff;
+  --color-ink: #0b0c0e;
+  --color-ink-2: #4a4f56;
+  --color-ink-3: #6b7078;
+  /* 冷灰中性色；对比度目标与改色流程见 README.md */
+  --color-line: #dee2e7;
+  --color-line-2: #b9bcc1;
+  --color-field-line: #8d9095;
+  --color-grid-line: #e3e5e8;
+  --color-hover: #f5f6f8;
+  /* 12% 是浅/深两套底色的折中；accent 自身来自 config.json，见 theme.generated.css */
+  --color-accent-soft: color-mix(in srgb, var(--color-accent) 12%, transparent);
+
+  /* 字阶：12 meta / 13 note / 14 row / 15 brand / 16 h2·lead；h1 用 clamp */
+  --text-meta: 0.75rem;
+  --text-meta--line-height: 1rem;
+  --text-note: 0.8125rem;
+  --text-note--line-height: 1.25rem;
+  --text-row: 0.875rem;
+  --text-row--line-height: 1.25rem;
+  --text-brand: 0.9375rem;
+  --text-brand--line-height: 1.25rem;
+  --text-h2: 1rem;
+  --text-h2--line-height: 1.75rem;
+  /* 窄屏 h2：低一档，配合卡头 py-2.5 */
+  --text-h2-phone: 0.9375rem;
+  --text-h2-phone--line-height: 1.375rem;
+
+  /* 组件尺寸：4px 网格；38（backtop）等例外也登记在这里，不散落到组件里 */
+  --size-logo: 22px;
+  --size-icon: 15px;
+  --size-icon-sm: 13px;
+  --size-dot: 5px;
+  --size-backtop: 38px;
+  --text-lead: 1rem;
+  --text-lead--line-height: 1.75rem;
+
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-mark: 6px;
+
+  /* 页面左右留白：容器宽度与移动端导航出血共用这一个值 */
+  --page-gutter: 20px;
+  /* 56 = 36 控件 + 上下各 10；--spacing-hdr 是 JS 实测的真实占用 */
+  --header-h: 56px;
+  --spacing-hdr: 56px;
+  --spacing-wrap: 1180px;
+  --spacing-rail: 224px;
+  /* row-link 列间距：显式定义，不借 Tailwind 内置 spacing */
+  --row-gap: 1rem;
+
+  /* 断点取「窄侧含边界」：max-rail 即 ≤1180 */
+  --breakpoint-rail: 1181px;
+  --breakpoint-compact: 861px;
+  --breakpoint-phone: 641px;
+  /* ≥1340 时回顶按钮已让出内容列，页脚可减底距 */
+  --breakpoint-wide: 1340px;
+  /* 一次性窄屏：≤400 隐藏键盘提示，≤340 隐藏页眉分隔 */
+  --breakpoint-tiny: 401px;
+  --breakpoint-narrow: 341px;
+
+  /* 首字母色块：-h 由 .mg-h0..7 注入（CSP 禁内联 style） */
+  --mark-fg-s: 48%;
+  --mark-fg-l: 30%;
+  --mark-bg-s: 46%;
+  --mark-bg-l: 92%;
+  --mark-border-l: 82%;
+
+  --shadow-card: 0 1px 2px rgb(11 12 14 / 0.05), 0 2px 8px rgb(11 12 14 / 0.03);
+
+  --ease-out-cjk: cubic-bezier(0.2, 0.6, 0.2, 1);
+
+  /* both 不可省：延迟期间要停在 from 状态（404 stagger） */
+  --animate-rise: rise 260ms var(--ease-out-cjk) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+}
+
+:root {
+  color-scheme: light;
+}
+
+/* 两套主题只换 token；无 JS 时由系统偏好兜底 */
+
+/* 深色（显式切换）；与下方系统偏好兜底块逐行一致 */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-surface: #131316;
+  --color-ink: #e6e8ec;
+  --color-ink-2: #929aa3;
+  --color-ink-3: #7f868e;
+  --color-line: #282b2e;
+  --color-line-2: #424449;
+  --color-field-line: #63666a;
+  --color-grid-line: #1f2123;
+  --color-hover: #1a1b1d;
+  --mark-fg-s: 46%;
+  --mark-fg-l: 68%;
+  --mark-bg-s: 24%;
+  --mark-bg-l: 15%;
+  --mark-border-l: 23%;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.45);
+}
+
+/* 系统偏好兜底；与上方深色块逐行一致 */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --color-surface: #131316;
+    --color-ink: #e6e8ec;
+    --color-ink-2: #929aa3;
+    --color-ink-3: #7f868e;
+    --color-line: #282b2e;
+    --color-line-2: #424449;
+    --color-field-line: #63666a;
+    --color-grid-line: #1f2123;
+    --color-hover: #1a1b1d;
+    --mark-fg-s: 46%;
+    --mark-fg-l: 68%;
+    --mark-bg-s: 24%;
+    --mark-bg-l: 15%;
+    --mark-border-l: 23%;
+    --shadow-card: 0 1px 2px rgb(0 0 0 / 0.45);
+  }
+}
+
+/* 高对比：只提墨色与描边，底色仍由主题自持 */
+@media (prefers-contrast: more) {
+  :root:root {
+    --color-ink-2: #3d4248;
+    --color-ink-3: #3d4248;
+    --color-line: #b6bbc2;
+    --color-line-2: #8b919a;
+    --color-field-line: #3d4248;
+  }
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root:root:not([data-theme]) {
+    --color-ink-2: #d4d8dd;
+    --color-ink-3: #d4d8dd;
+    --color-line: #4a5058;
+    --color-line-2: #6b7280;
+    --color-field-line: #8b9299;
+  }
+}
+@media (prefers-contrast: more) {
+  :root[data-theme="dark"] {
+    --color-ink-2: #d4d8dd;
+    --color-ink-3: #d4d8dd;
+    --color-line: #4a5058;
+    --color-line-2: #6b7280;
+    --color-field-line: #8b9299;
+  }
+}

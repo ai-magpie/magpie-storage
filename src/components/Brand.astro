@@ -1,0 +1,31 @@
+---
+import LogoMark from "./LogoMark.astro";
+import { t } from "../lib/i18n.ts";
+
+/**
+ * 品牌入口：class 补布局，logoClass 控尺寸（静态类名才能被 Tailwind 扫到）；
+ * href 必须相对（子路径部署）；44px 热区用 ::after 纵向扩。
+ */
+interface Props {
+  name: string;
+  href: string;
+  class?: string;
+  logoClass?: string;
+}
+
+const { name, href, class: className, logoClass = "size-(--size-logo)" } = Astro.props;
+---
+
+<a
+  class:list={[
+    "relative inline-flex items-center gap-2 font-semibold text-brand tracking-[-0.01em] text-ink no-underline",
+    "after:absolute after:inset-x-0 after:-inset-y-[11px]",
+    "focus-ring",
+    className
+  ]}
+  href={href}
+  aria-label={t("nav.home", { name })}
+>
+  <LogoMark class={logoClass} />
+  <span translate="no">{name}</span>
+</a>

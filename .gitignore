@@ -1,0 +1,34 @@
+# 依赖与系统文件
+node_modules/
+.DS_Store
+*.log
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# 编辑器与工具缓存
+.vscode/
+.idea/
+.eslintcache
+.prettiercache
+*.tsbuildinfo
+
+# 站点构建产物
+dist/
+
+# 本机网络下的外链忽略清单
+.link-check.local.json
+
+# 本地文档（AI 生成文档统一放 docs/ 下，避免误提交）
+docs/
+
+# Astro 生成的类型目录
+.astro/
+
+# 本地调试产物
+.tmp/
+
+# 模板初始化标记（本地状态，不提交）
+.template-initialized

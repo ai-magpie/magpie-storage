@@ -1,0 +1,39 @@
+---
+import { MARK } from "../../scripts/lib/logo.ts";
+
+/**
+ * 站点标记；尺寸由调用方给静态类名（Tailwind 扫描）。
+ * 几何来自 scripts/lib/logo.ts（与 favicon 共用同一份），这里只负责跟随主题的着色：
+ * 方块的 --color-ink、笔画的 --color-bg、点缀的 --color-accent 都会随深浅色切换。
+ */
+interface Props {
+  class?: string;
+}
+
+const { class: className = "size-(--size-logo)" } = Astro.props;
+---
+
+<svg
+  class:list={["rounded-mark", className]}
+  viewBox={`0 0 ${MARK.size} ${MARK.size}`}
+  width={MARK.size}
+  height={MARK.size}
+  aria-hidden="true"
+>
+  <rect
+    class="forced-colors:fill-[Canvas] forced-colors:stroke-[CanvasText]"
+    width={MARK.rect.width}
+    height={MARK.rect.height}
+    rx={MARK.rect.rx}
+    fill="var(--color-ink)"
+  />
+  <path
+    d={MARK.path}
+    fill="none"
+    stroke="var(--color-bg)"
+    stroke-width={MARK.strokeWidth}
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx={MARK.dot.cx} cy={MARK.dot.cy} r={MARK.dot.r} fill="var(--color-accent)" />
+</svg>
