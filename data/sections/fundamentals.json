@@ -1,0 +1,82 @@
+{
+  "id": "fundamentals",
+  "title": "存储基础",
+  "description": "介质、协议、格式与标准，选型前先建立坐标系。",
+  "items": [
+    {
+      "name": "SNIA",
+      "url": "https://www.snia.org/",
+      "description": "存储行业的标准化组织，规范、白皮书与教程的主要来源。"
+    },
+    {
+      "name": "SNIA Dictionary",
+      "url": "https://www.snia.org/education/dictionary",
+      "description": "存储术语的权威定义，遇到名词歧义先查这里。"
+    },
+    {
+      "name": "NVM Express",
+      "url": "https://nvmexpress.org/",
+      "description": "NVMe 系列规范的官方站点，理解现代 SSD 与远程存储的基础。"
+    },
+    {
+      "name": "SPDK",
+      "url": "https://spdk.io/",
+      "description": "用户态存储开发套件，高性能 NVMe 与 IO 栈的参考实现。"
+    },
+    {
+      "name": "io_uring",
+      "url": "https://github.com/axboe/liburing",
+      "description": "Linux 现代异步 IO 接口的参考实现与文档。"
+    },
+    {
+      "name": "POSIX 标准",
+      "url": "https://pubs.opengroup.org/onlinepubs/9699919799/",
+      "description": "文件与 IO 语义的权威定义，判断 POSIX 兼容性的依据。"
+    },
+    {
+      "name": "Amazon S3 API",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/API/",
+      "description": "对象存储事实上的接口标准，做兼容性对照的基准。"
+    },
+    {
+      "name": "s3-tests",
+      "url": "https://github.com/ceph/s3-tests",
+      "description": "Ceph 维护的 S3 兼容性测试套件，用来验证实现覆盖程度。"
+    },
+    {
+      "name": "CNCF 存储全景",
+      "url": "https://landscape.cncf.io/?group=storage",
+      "description": "云原生存储项目的分类地图，找方向比搜文章快。"
+    },
+    {
+      "name": "Linux 内核文件系统文档",
+      "url": "https://docs.kernel.org/filesystems/",
+      "description": "各文件系统的实现与挂载参数说明，排障时最可靠。"
+    },
+    {
+      "name": "SNIA Swordfish",
+      "url": "https://www.snia.org/tech_activities/standards/curr_standards/swordfish",
+      "description": "存储管理的 RESTful 标准，作用类似存储版的 Redfish。"
+    },
+    {
+      "name": "Apache Parquet",
+      "url": "https://parquet.apache.org/",
+      "description": "列式文件格式规范，分析型存储的通用交换格式。"
+    },
+    {
+      "name": "Apache Arrow",
+      "url": "https://arrow.apache.org/",
+      "description": "列式内存格式，跨语言零拷贝与分析引擎的底座。"
+    },
+    {
+      "name": "Jerasure",
+      "url": "https://github.com/ceph/jerasure",
+      "description": "纠删码编解码库，理解 EC 与副本取舍的入口。"
+    },
+    {
+      "name": "WebDAV RFC 4918",
+      "url": "https://www.rfc-editor.org/rfc/rfc4918",
+      "description": "基于 HTTP 的文件协作协议，网盘与挂载工具的通用接口。"
+    }
+  ]
+}

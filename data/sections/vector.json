@@ -1,0 +1,107 @@
+{
+  "id": "vector",
+  "title": "向量数据库",
+  "description": "按相似度检索嵌入向量，RAG 与语义搜索的存储层。",
+  "items": [
+    {
+      "name": "Milvus",
+      "url": "https://milvus.io/",
+      "description": "最主流的开源向量库，分布式架构、索引类型齐全。"
+    },
+    {
+      "name": "Qdrant",
+      "url": "https://qdrant.tech/",
+      "description": "Rust 实现的向量库，过滤检索与部署体验好。"
+    },
+    {
+      "name": "Weaviate",
+      "url": "https://weaviate.io/",
+      "description": "带内置向量化模块的向量库，支持混合检索。"
+    },
+    {
+      "name": "Chroma",
+      "url": "https://www.trychroma.com/",
+      "description": "面向原型的轻量向量库，几行代码即可接入。"
+    },
+    {
+      "name": "pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "description": "PostgreSQL 的向量扩展，不引入新组件就能做语义检索。"
+    },
+    {
+      "name": "Pinecone",
+      "url": "https://www.pinecone.io/",
+      "description": "全托管向量库，免运维、按用量计费。"
+    },
+    {
+      "name": "LanceDB",
+      "url": "https://lancedb.com/",
+      "description": "嵌入式向量库，数据落在对象存储或本地文件。"
+    },
+    {
+      "name": "FAISS",
+      "url": "https://github.com/facebookresearch/faiss",
+      "description": "向量检索算法库，研究与非服务化场景的标准实现。"
+    },
+    {
+      "name": "Elasticsearch 向量检索",
+      "url": "https://www.elastic.co/what-is/vector-search",
+      "description": "复用现有 ES 做 kNN 检索，省去新增存储组件。"
+    },
+    {
+      "name": "OpenSearch k-NN",
+      "url": "https://opensearch.org/docs/latest/search-plugins/knn/",
+      "description": "OpenSearch 的向量检索插件，支持多种近似算法。"
+    },
+    {
+      "name": "Zilliz Cloud",
+      "url": "https://zilliz.com/",
+      "description": "Milvus 的商业托管版，免去集群调优。"
+    },
+    {
+      "name": "VikingDB",
+      "url": "https://www.volcengine.com/product/VikingDB",
+      "description": "火山引擎的向量库，与国内大模型服务配套。"
+    },
+    {
+      "name": "DashVector",
+      "url": "https://www.alibabacloud.com/product/dashvector",
+      "description": "阿里云向量检索服务，与百炼平台集成。"
+    },
+    {
+      "name": "Tencent VectorDB",
+      "url": "https://cloud.tencent.com/product/vdb",
+      "description": "腾讯云向量数据库，支持亿级规模检索。"
+    },
+    {
+      "name": "Azure AI Search 向量",
+      "url": "https://learn.microsoft.com/azure/search/vector-search-overview",
+      "description": "Azure 托管检索的向量能力，与 OpenAI 服务打通。"
+    },
+    {
+      "name": "Vertex AI Vector Search",
+      "url": "https://cloud.google.com/vertex-ai/docs/vector-search/overview",
+      "description": "GCP 的托管向量检索，面向大规模低延迟场景。"
+    },
+    {
+      "name": "Marqo",
+      "url": "https://www.marqo.ai/",
+      "description": "端到端的多模态向量搜索引擎，内嵌模型。"
+    },
+    {
+      "name": "Vald",
+      "url": "https://vald.vdaas.org/",
+      "description": "云原生分布式向量检索，基于 NGT 算法。"
+    },
+    {
+      "name": "USearch",
+      "url": "https://github.com/unum-cloud/usearch",
+      "description": "轻量向量索引库，跨语言绑定，适合嵌入部署。"
+    },
+    {
+      "name": "Oracle AI Vector Search",
+      "url": "https://www.oracle.com/database/ai-vector-search/",
+      "description": "在 Oracle 数据库内做向量检索，省去独立向量库。"
+    }
+  ]
+}

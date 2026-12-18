@@ -1,0 +1,77 @@
+{
+  "id": "lakehouse",
+  "title": "湖仓与表格式",
+  "description": "对象存储上的表格式与元数据层，让数据湖具备事务与演进能力。",
+  "items": [
+    {
+      "name": "Apache Iceberg",
+      "url": "https://iceberg.apache.org/",
+      "description": "事实上的开放表格式标准，多引擎兼容、隐藏分区与时间旅行。"
+    },
+    {
+      "name": "Delta Lake",
+      "url": "https://delta.io/",
+      "description": "Databricks 主导的表格式，事务日志成熟、Spark 支持最顺。"
+    },
+    {
+      "name": "Apache Hudi",
+      "url": "https://hudi.apache.org/",
+      "description": "强调增量写入与近实时更新的湖仓表格式。"
+    },
+    {
+      "name": "Apache Paimon",
+      "url": "https://paimon.apache.org/",
+      "description": "流批一体的湖仓格式，Flink 生态的实时入湖首选。"
+    },
+    {
+      "name": "Apache Gravitino",
+      "url": "https://gravitino.apache.org/",
+      "description": "多源元数据联邦层，统一管理异构 catalog。"
+    },
+    {
+      "name": "Nessie",
+      "url": "https://projectnessie.org/",
+      "description": "给数据湖加 Git 式分支与提交语义。"
+    },
+    {
+      "name": "Lance",
+      "url": "https://lance.org/",
+      "description": "面向多模态与向量数据的列式格式，随机读性能好。"
+    },
+    {
+      "name": "Apache ORC",
+      "url": "https://orc.apache.org/",
+      "description": "Hive 生态的列式文件格式，压缩与谓词下推成熟。"
+    },
+    {
+      "name": "Project Nessie 文档",
+      "url": "https://docs.projectnessie.org/",
+      "description": "Nessie 的部署与版本化语义说明。"
+    },
+    {
+      "name": "DuckLake",
+      "url": "https://ducklake.select/",
+      "description": "用关系库做元数据、用对象存储放数据的轻量湖仓格式。"
+    },
+    {
+      "name": "Apache Amoro",
+      "url": "https://amoro.apache.org/",
+      "description": "湖仓管理平台，做表格式的小文件合并与自优化。"
+    },
+    {
+      "name": "Open Table Formats 对比",
+      "url": "https://iceberg.apache.org/docs/latest/",
+      "description": "Iceberg 官方规范文档，对照其他格式差异的基准。"
+    },
+    {
+      "name": "Apache Polaris",
+      "url": "https://polaris.apache.org/",
+      "description": "Iceberg 的开放 catalog 实现，跨引擎共享表元数据。"
+    },
+    {
+      "name": "Apache Hive 兼容层",
+      "url": "https://iceberg.apache.org/docs/latest/hive/",
+      "description": "Iceberg 对 Hive 元数据与查询的兼容说明。"
+    }
+  ]
+}

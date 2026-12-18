@@ -1,0 +1,82 @@
+{
+  "id": "file-share",
+  "title": "文件同步与网盘",
+  "description": "自建网盘、同步盘与文件传输工具，面向协作与分发。",
+  "items": [
+    {
+      "name": "Nextcloud",
+      "url": "https://nextcloud.com/",
+      "description": "自建协作网盘，文件、日历、在线文档一体。"
+    },
+    {
+      "name": "ownCloud",
+      "url": "https://owncloud.com/",
+      "description": "老牌自建网盘，企业版提供合规与集成能力。"
+    },
+    {
+      "name": "Seafile",
+      "url": "https://www.seafile.com/",
+      "description": "以块级同步见长的自建网盘，大文件与多端同步稳。"
+    },
+    {
+      "name": "Syncthing",
+      "url": "https://syncthing.net/",
+      "description": "点对点文件同步，无需中心服务器。"
+    },
+    {
+      "name": "Resilio Sync",
+      "url": "https://www.resilio.com/",
+      "description": "商业 P2P 同步工具，弱网与大目录场景表现好。"
+    },
+    {
+      "name": "Filebrowser",
+      "url": "https://filebrowser.org/",
+      "description": "单二进制 Web 文件管理器，给目录加个网页界面。"
+    },
+    {
+      "name": "AList",
+      "url": "https://alist.nn.ci/",
+      "description": "多网盘聚合挂载，把各家云盘统一成一个入口。"
+    },
+    {
+      "name": "Cloudreve",
+      "url": "https://cloudreve.org/",
+      "description": "自建网盘系统，支持多家对象存储作为后端。"
+    },
+    {
+      "name": "Filestash",
+      "url": "https://www.filestash.app/",
+      "description": "给任意存储加 Web 界面的文件管理器，支持 S3、FTP、Git。"
+    },
+    {
+      "name": "Dufs",
+      "url": "https://github.com/sigoden/dufs",
+      "description": "轻量静态文件服务器，支持 WebDAV 与上传。"
+    },
+    {
+      "name": "Croc",
+      "url": "https://github.com/schollz/croc",
+      "description": "端到端加密的临时文件传输，跨设备一条命令。"
+    },
+    {
+      "name": "Magic Wormhole",
+      "url": "https://github.com/magic-wormhole/magic-wormhole",
+      "description": "用口令短语建立安全传输通道，适合一次性发文件。"
+    },
+    {
+      "name": "LocalSend",
+      "url": "https://localsend.org/",
+      "description": "局域网内跨平台传文件，不经过服务器。"
+    },
+    {
+      "name": "Joplin",
+      "url": "https://joplinapp.org/",
+      "description": "端到端加密的笔记同步，可对接自建 WebDAV 或 S3。"
+    },
+    {
+      "name": "Rclone Mount",
+      "url": "https://rclone.org/commands/rclone_mount/",
+      "description": "把对象存储挂成本地目录，兼容性最好的通用方案。"
+    }
+  ]
+}

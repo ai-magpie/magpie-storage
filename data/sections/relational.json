@@ -1,0 +1,112 @@
+{
+  "id": "relational",
+  "title": "关系型数据库",
+  "description": "以 SQL 与事务为核心，业务系统的主存储。",
+  "items": [
+    {
+      "name": "PostgreSQL",
+      "url": "https://www.postgresql.org/",
+      "description": "功能最完整的开源关系库，扩展生态极强。"
+    },
+    {
+      "name": "MySQL",
+      "url": "https://www.mysql.com/",
+      "description": "应用最广的开源关系库，运维资料与人才储备最多。"
+    },
+    {
+      "name": "MariaDB",
+      "url": "https://mariadb.org/",
+      "description": "MySQL 的开源分支，兼容协议并补充了新引擎。"
+    },
+    {
+      "name": "Oracle Database",
+      "url": "https://www.oracle.com/database/",
+      "description": "商业关系库的标杆，金融与大型企业核心系统常见。"
+    },
+    {
+      "name": "SQL Server",
+      "url": "https://www.microsoft.com/sql-server",
+      "description": "微软的关系库，与 Windows 及 .NET 生态深度集成。"
+    },
+    {
+      "name": "IBM Db2",
+      "url": "https://www.ibm.com/products/db2",
+      "description": "老牌商业关系库，主机与大型机环境仍在用。"
+    },
+    {
+      "name": "Firebird",
+      "url": "https://firebirdsql.org/",
+      "description": "轻量关系库，部署简单，中小型系统常用。"
+    },
+    {
+      "name": "Amazon RDS",
+      "url": "https://aws.amazon.com/rds/",
+      "description": "AWS 托管关系库，覆盖 MySQL、PostgreSQL 与商业库。"
+    },
+    {
+      "name": "Amazon Aurora",
+      "url": "https://aws.amazon.com/rds/aurora/",
+      "description": "AWS 云原生关系库，存储自动扩展、副本延迟低。"
+    },
+    {
+      "name": "Google Cloud SQL",
+      "url": "https://cloud.google.com/sql",
+      "description": "GCP 托管 MySQL、PostgreSQL 与 SQL Server。"
+    },
+    {
+      "name": "Google AlloyDB",
+      "url": "https://cloud.google.com/alloydb",
+      "description": "兼容 PostgreSQL 的托管库，分析与事务混合负载优化。"
+    },
+    {
+      "name": "Azure SQL Database",
+      "url": "https://azure.microsoft.com/products/azure-sql/database/",
+      "description": "Azure 托管 SQL Server，弹性与无服务器档位齐全。"
+    },
+    {
+      "name": "Aliyun RDS",
+      "url": "https://www.aliyun.com/product/rds",
+      "description": "阿里云托管关系库，国内合规与运维配套完整。"
+    },
+    {
+      "name": "TencentDB for MySQL",
+      "url": "https://cloud.tencent.com/product/cdb",
+      "description": "腾讯云托管 MySQL，与云上监控备份打通。"
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "description": "基于 PostgreSQL 的后端平台，附带鉴权与实时订阅。"
+    },
+    {
+      "name": "Neon",
+      "url": "https://neon.com/",
+      "description": "Serverless PostgreSQL，支持分支与按需伸缩。"
+    },
+    {
+      "name": "PgBouncer",
+      "url": "https://www.pgbouncer.org/",
+      "description": "PostgreSQL 连接池，解决连接数瓶颈的标配。"
+    },
+    {
+      "name": "Pgpool-II",
+      "url": "https://www.pgpool.net/",
+      "description": "PostgreSQL 中间件，提供连接池、读写分离与故障切换。"
+    },
+    {
+      "name": "Percona",
+      "url": "https://www.percona.com/",
+      "description": "MySQL 与 MongoDB 的增强发行版与运维工具集。"
+    },
+    {
+      "name": "MariaDB Galera Cluster",
+      "url": "https://mariadb.com/kb/en/galera-cluster/",
+      "description": "多主同步复制集群，给 MariaDB 加高可用。"
+    },
+    {
+      "name": "MySQL HeatWave",
+      "url": "https://www.oracle.com/mysql/heatwave/",
+      "description": "MySQL 内置的列式分析引擎，混合负载不必另建数仓。"
+    }
+  ]
+}

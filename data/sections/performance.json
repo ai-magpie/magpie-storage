@@ -1,0 +1,122 @@
+{
+  "id": "performance",
+  "title": "性能与运维",
+  "description": "压测、监控、容量与成本，验证存储真的达标。",
+  "items": [
+    {
+      "name": "fio",
+      "url": "https://fio.readthedocs.io/",
+      "description": "块设备与文件系统压测的标准工具，能复现各种 IO 模式。"
+    },
+    {
+      "name": "YCSB",
+      "url": "https://github.com/brianfrankcooper/YCSB",
+      "description": "KV 与数据库的基准测试套件，可横向对比多种引擎。"
+    },
+    {
+      "name": "sysbench",
+      "url": "https://github.com/akopytov/sysbench",
+      "description": "通用基准工具，含 OLTP 与文件 IO 测试模式。"
+    },
+    {
+      "name": "TPC-C 规范",
+      "url": "https://www.tpc.org/tpcc/",
+      "description": "事务型数据库的权威基准定义，评估 OLTP 能力的依据。"
+    },
+    {
+      "name": "TPC-H 规范",
+      "url": "https://www.tpc.org/tpch/",
+      "description": "决策支持系统的基准，衡量 OLAP 查询能力。"
+    },
+    {
+      "name": "HammerDB",
+      "url": "https://www.hammerdb.com/",
+      "description": "开源数据库压测工具，图形化跑 TPC-C 与 TPC-H。"
+    },
+    {
+      "name": "pgbench",
+      "url": "https://www.postgresql.org/docs/current/pgbench.html",
+      "description": "PostgreSQL 自带的压测工具，快速定位性能基线。"
+    },
+    {
+      "name": "mysqlslap",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/mysqlslap.html",
+      "description": "MySQL 官方基准工具，适合做并发与语句对比。"
+    },
+    {
+      "name": "Prometheus Alertmanager",
+      "url": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+      "description": "指标告警的分组、抑制与路由组件。"
+    },
+    {
+      "name": "Grafana",
+      "url": "https://grafana.com/oss/grafana/",
+      "description": "可视化与仪表盘平台，对接几乎所有存储指标源。"
+    },
+    {
+      "name": "Node Exporter",
+      "url": "https://github.com/prometheus/node_exporter",
+      "description": "主机层指标采集，磁盘、文件系统与网络的必备。"
+    },
+    {
+      "name": "Percona Monitoring and Management",
+      "url": "https://www.percona.com/software/database-tools/percona-monitoring-and-management",
+      "description": "MySQL 与 MongoDB 的开箱监控方案。"
+    },
+    {
+      "name": "pg_stat_statements",
+      "url": "https://www.postgresql.org/docs/current/pgstatstatements.html",
+      "description": "PostgreSQL 的语句级统计扩展，找慢查询先看它。"
+    },
+    {
+      "name": "MySQL Performance Schema",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/performance-schema.html",
+      "description": "MySQL 内置的性能诊断表，定位锁与 IO 热点。"
+    },
+    {
+      "name": "explain.depesz.com",
+      "url": "https://explain.depesz.com/",
+      "description": "PostgreSQL 执行计划可视化，快速看懂代价分布。"
+    },
+    {
+      "name": "Jaeger",
+      "url": "https://www.jaegertracing.io/",
+      "description": "分布式追踪系统，定位跨存储调用的延迟来源。"
+    },
+    {
+      "name": "OpenTelemetry",
+      "url": "https://opentelemetry.io/",
+      "description": "可观测数据的统一采集标准，指标日志追踪一套协议。"
+    },
+    {
+      "name": "Chaos Mesh",
+      "url": "https://chaos-mesh.org/",
+      "description": "Kubernetes 混沌工程，验证存储故障时的行为。"
+    },
+    {
+      "name": "LitmusChaos",
+      "url": "https://litmuschaos.io/",
+      "description": "云原生混沌平台，内置存储与网络故障实验。"
+    },
+    {
+      "name": "OpenCost",
+      "url": "https://opencost.io/",
+      "description": "Kubernetes 成本拆分工具，把存储开销算到工作负载。"
+    },
+    {
+      "name": "Infracost",
+      "url": "https://www.infracost.io/",
+      "description": "在 PR 阶段估算基础设施成本变化，含存储资源。"
+    },
+    {
+      "name": "S3bench",
+      "url": "https://github.com/igneous-systems/s3bench",
+      "description": "对象存储的并发压测工具，验证吞吐与延迟曲线。"
+    },
+    {
+      "name": "Warp",
+      "url": "https://github.com/minio/warp",
+      "description": "MinIO 出品的高并发 S3 基准工具，报告维度细。"
+    }
+  ]
+}

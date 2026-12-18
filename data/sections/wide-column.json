@@ -1,0 +1,62 @@
+{
+  "id": "wide-column",
+  "title": "宽列存储",
+  "description": "按行键分布的海量稀疏列，写入吞吐优先。",
+  "items": [
+    {
+      "name": "Apache Cassandra",
+      "url": "https://cassandra.apache.org/",
+      "description": "去中心化宽列库，多活部署与写入扩展的经典方案。"
+    },
+    {
+      "name": "ScyllaDB",
+      "url": "https://www.scylladb.com/",
+      "description": "用 C++ 重写的 Cassandra 兼容库，延迟与密度更优。"
+    },
+    {
+      "name": "Apache HBase",
+      "url": "https://hbase.apache.org/",
+      "description": "Hadoop 生态的宽列存储，支持海量随机读写。"
+    },
+    {
+      "name": "Google Cloud Bigtable",
+      "url": "https://cloud.google.com/bigtable",
+      "description": "托管宽列存储，HBase 客户端可直接对接。"
+    },
+    {
+      "name": "Azure Table Storage",
+      "url": "https://azure.microsoft.com/products/storage/tables/",
+      "description": "Azure 的低成本 KV/宽列服务，适合海量简单实体。"
+    },
+    {
+      "name": "Amazon Keyspaces",
+      "url": "https://aws.amazon.com/keyspaces/",
+      "description": "兼容 Cassandra 协议的托管服务，免运维迁移。"
+    },
+    {
+      "name": "阿里云 Lindorm",
+      "url": "https://www.aliyun.com/product/lindorm",
+      "description": "多模型托管存储，宽表、时序、搜索与文件能力合一。"
+    },
+    {
+      "name": "Huawei Cloud CloudTable",
+      "url": "https://www.huaweicloud.com/product/cloudtable.html",
+      "description": "华为云托管 HBase 与 OpenTSDB 服务。"
+    },
+    {
+      "name": "Apache Kudu",
+      "url": "https://kudu.apache.org/",
+      "description": "兼顾随机读写与批量扫描的列式存储，常与 Impala 搭配。"
+    },
+    {
+      "name": "Apache Accumulo",
+      "url": "https://accumulo.apache.org/",
+      "description": "带单元级安全标签的宽列库，源自 NSA。"
+    },
+    {
+      "name": "Bigtable HBase 客户端",
+      "url": "https://cloud.google.com/bigtable/docs/hbase-client",
+      "description": "用 HBase API 访问 Bigtable 的兼容层说明。"
+    }
+  ]
+}

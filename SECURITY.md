@@ -10,7 +10,7 @@ Magpie 是一个静态站点：清单数据在 `data/`，构建与校验脚本�
 
 **请不要开公开 issue。** 使用 GitHub 的私密漏洞上报：
 
-<https://github.com/ai-magpie/magpie/security/advisories/new>
+<https://github.com/ai-magpie/magpie-storage/security/advisories/new>
 
 也可以在仓库的 Security 标签页里选择 Advisories → Report a vulnerability。
 
