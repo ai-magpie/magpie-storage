@@ -1,42 +1,127 @@
 {
   "id": "learning",
   "title": "学习资源",
-  "description": "系统学习大模型与 Agent 的课程、论文、博客与通讯，偏长期价值而非工具。",
+  "description": "系统学习存储原理与工程实践的书、课、论文与基准报告。",
   "items": [
     {
-      "name": "DeepLearning.AI",
-      "url": "https://www.deeplearning.ai/",
-      "description": "吴恩达团队的 AI 课程平台，覆盖 LLM、Agent 与工程实践。"
+      "name": "Designing Data-Intensive Applications",
+      "url": "https://dataintensive.net/",
+      "description": "分布式数据系统的经典教材，存储与一致性章节必读。"
     },
     {
-      "name": "Hugging Face Learn",
-      "url": "https://huggingface.co/learn",
-      "description": "Hugging Face 的免费课程与教程，覆盖 NLP、Agent 与模型部署。"
+      "name": "Database Internals",
+      "url": "https://www.databass.dev/",
+      "description": "从 B-Tree 到 LSM 与分布式共识，讲透存储引擎实现。"
     },
     {
-      "name": "fast.ai",
-      "url": "https://www.fast.ai/",
-      "description": "面向实践者的免费深度学习课程，强调自顶向下学习。"
+      "name": "Readings in Database Systems",
+      "url": "https://redbook.io/",
+      "description": "数据库领域的经典论文选集，俗称红皮书。"
     },
     {
-      "name": "Karpathy Zero to Hero",
-      "url": "https://karpathy.ai/zero-to-hero.html",
-      "description": "从零实现语言模型的系列课程，适合理解 LLM 原理。"
+      "name": "Systems Performance",
+      "url": "https://www.brendangregg.com/systems-performance-2nd-edition-book.html",
+      "description": "Brendan Gregg 的性能分析方法论，含大量存储 IO 工具。"
     },
     {
-      "name": "arXiv cs.CL",
-      "url": "https://arxiv.org/list/cs.CL/recent",
-      "description": "计算语言学子分类的预印本列表，是追踪模型与 Agent 进展的最快来源。"
+      "name": "The Art of Unix Programming",
+      "url": "https://catb.org/esr/writings/taoup/html/",
+      "description": "文件与抽象设计的经典论述，理解 POSIX 语义的来由。"
     },
     {
-      "name": "simonwillison.net",
-      "url": "https://simonwillison.net/",
-      "description": "Simon Willison 的博客，LLM 应用与工具链的一手实践笔记，信噪比极高。"
+      "name": "MIT 6.824 Distributed Systems",
+      "url": "https://pdos.csail.mit.edu/6.824/",
+      "description": "分布式系统课程，实验涵盖复制、分片与一致性。"
     },
     {
-      "name": "Latent Space",
-      "url": "https://www.latent.space/",
-      "description": "面向 AI 工程师的播客与通讯，关注工程实践与产品落地。"
+      "name": "CMU 15-445 Database Systems",
+      "url": "https://15445.courses.cs.cmu.edu/",
+      "description": "数据库系统实现课程，从缓冲池讲到并发控制。"
+    },
+    {
+      "name": "CMU 15-721 Advanced Database Systems",
+      "url": "https://15721.courses.cs.cmu.edu/",
+      "description": "进阶课程，覆盖列存、编译执行与云原生数据库。"
+    },
+    {
+      "name": "USENIX FAST",
+      "url": "https://www.usenix.org/conference/fast25",
+      "description": "文件与存储技术会议，工业界与学术界的一手成果。"
+    },
+    {
+      "name": "SIGMOD",
+      "url": "https://sigmod.org/",
+      "description": "数据管理顶级会议，数据库系统研究的风向标。"
+    },
+    {
+      "name": "VLDB",
+      "url": "https://www.vldb.org/",
+      "description": "超大规模数据库会议，工程落地论文集中。"
+    },
+    {
+      "name": "OSDI",
+      "url": "https://www.usenix.org/conference/osdi25",
+      "description": "操作系统设计与实现会议，存储系统论文的重要来源。"
+    },
+    {
+      "name": "arXiv cs.DB",
+      "url": "https://arxiv.org/list/cs.DB/recent",
+      "description": "数据库方向预印本，跟进新系统与新架构最快。"
+    },
+    {
+      "name": "The Morning Paper",
+      "url": "https://blog.acolyer.org/",
+      "description": "经典系统论文的解读博客，适合补基础。"
+    },
+    {
+      "name": "Marc Brooker's Blog",
+      "url": "https://brooker.co.za/blog/",
+      "description": "AWS 工程师的博客，讲透队列、缓存与一致性权衡。"
+    },
+    {
+      "name": "Aphyr Jepsen",
+      "url": "https://jepsen.io/analyses",
+      "description": "分布式数据库一致性测试报告，选型前值得先看结论。"
+    },
+    {
+      "name": "DB-Engines Ranking",
+      "url": "https://db-engines.com/en/ranking",
+      "description": "数据库流行度排行，判断生态活跃度的参考。"
+    },
+    {
+      "name": "ClickBench",
+      "url": "https://benchmark.clickhouse.com/",
+      "description": "分析型数据库的公开基准，横向对比查询性能。"
+    },
+    {
+      "name": "VectorDBBench",
+      "url": "https://github.com/zilliztech/VectorDBBench",
+      "description": "向量数据库基准工具与榜单，比较召回与延迟。"
+    },
+    {
+      "name": "StorageReview",
+      "url": "https://www.storagereview.com/",
+      "description": "存储硬件评测站点，选盘与阵列时的实测参考。"
+    },
+    {
+      "name": "SNIA 教程与网络研讨会",
+      "url": "https://www.snia.org/education",
+      "description": "厂商中立的存储技术课程与录制回放。"
+    },
+    {
+      "name": "PostgreSQL 官方文档",
+      "url": "https://www.postgresql.org/docs/",
+      "description": "公认质量最高的数据库文档，索引与事务章节值得通读。"
+    },
+    {
+      "name": "Redis 官方文档",
+      "url": "https://redis.io/docs/latest/",
+      "description": "数据结构、持久化与集群的权威说明。"
+    },
+    {
+      "name": "The Log",
+      "url": "https://www.linkedin.com/blog/engineering/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying",
+      "description": "Jay Kreps 的经典长文，讲清日志式存储为什么能统一数据架构。"
     }
   ]
 }

@@ -1,0 +1,117 @@
+{
+  "id": "governance",
+  "title": "数据治理与安全",
+  "description": "元数据、血缘、权限、加密与生命周期，让数据可控可审计。",
+  "items": [
+    {
+      "name": "DataHub",
+      "url": "https://datahubproject.io/",
+      "description": "LinkedIn 开源的元数据平台，血缘与检索能力完整。"
+    },
+    {
+      "name": "Apache Atlas",
+      "url": "https://atlas.apache.org/",
+      "description": "Hadoop 生态的元数据与血缘治理框架。"
+    },
+    {
+      "name": "OpenMetadata",
+      "url": "https://open-metadata.org/",
+      "description": "一体化元数据平台，含数据质量与治理工作流。"
+    },
+    {
+      "name": "Apache Ranger",
+      "url": "https://ranger.apache.org/",
+      "description": "Hadoop 生态的细粒度权限与审计组件。"
+    },
+    {
+      "name": "Apache Knox",
+      "url": "https://knox.apache.org/",
+      "description": "Hadoop 集群的统一访问网关，做认证与代理。"
+    },
+    {
+      "name": "Open Policy Agent",
+      "url": "https://www.openpolicyagent.org/",
+      "description": "通用策略引擎，为存储访问控制提供统一策略语言。"
+    },
+    {
+      "name": "HashiCorp Vault",
+      "url": "https://www.vaultproject.io/",
+      "description": "密钥与凭据管理，数据库动态凭据与加密即服务。"
+    },
+    {
+      "name": "AWS KMS",
+      "url": "https://aws.amazon.com/kms/",
+      "description": "AWS 的托管密钥服务，与各存储服务的加密集成。"
+    },
+    {
+      "name": "Vault Transit",
+      "url": "https://developer.hashicorp.com/vault/docs/secrets/transit",
+      "description": "应用侧字段级加密服务，密钥不出 Vault。"
+    },
+    {
+      "name": "Apache ShardingSphere 加密",
+      "url": "https://shardingsphere.apache.org/document/current/en/features/encrypt/",
+      "description": "在代理层做字段加密与脱敏，应用无感。"
+    },
+    {
+      "name": "Great Expectations",
+      "url": "https://greatexpectations.io/",
+      "description": "数据质量校验框架，把约束写成可执行断言。"
+    },
+    {
+      "name": "Soda",
+      "url": "https://www.soda.io/",
+      "description": "数据质量监控平台，支持 SQL 与 SodaCL 检查。"
+    },
+    {
+      "name": "dbt tests",
+      "url": "https://docs.getdbt.com/docs/build/tests",
+      "description": "在建模流程里内置数据测试，最早发现异常。"
+    },
+    {
+      "name": "Apache Griffin",
+      "url": "https://griffin.apache.org/",
+      "description": "大数据场景的数据质量与一致性校验平台。"
+    },
+    {
+      "name": "Marquez",
+      "url": "https://marquezproject.ai/",
+      "description": "OpenLineage 参考实现，采集作业级血缘。"
+    },
+    {
+      "name": "OpenLineage",
+      "url": "https://openlineage.io/",
+      "description": "血缘采集的开放标准，跨工具统一事件格式。"
+    },
+    {
+      "name": "Amundsen",
+      "url": "https://www.amundsen.io/",
+      "description": "Lyft 开源的数据目录，搜索与表详情体验好。"
+    },
+    {
+      "name": "Apache Gravitino 治理",
+      "url": "https://gravitino.apache.org/docs/latest/",
+      "description": "多源元数据联邦层的权限与治理说明。"
+    },
+    {
+      "name": "Alation",
+      "url": "https://www.alation.com/",
+      "description": "商业数据目录，面向大型组织的治理协作。"
+    },
+    {
+      "name": "Collibra",
+      "url": "https://www.collibra.com/",
+      "description": "商业数据治理平台，偏制度与流程管理。"
+    },
+    {
+      "name": "MinIO 对象锁定",
+      "url": "https://min.io/docs/minio/linux/administration/object-management/object-retention.html",
+      "description": "WORM 保留策略，满足合规留存的不可篡改要求。"
+    },
+    {
+      "name": "Ceph 桶策略",
+      "url": "https://docs.ceph.com/en/latest/radosgw/bucketpolicy/",
+      "description": "S3 风格的桶级访问策略，细粒度授权。"
+    }
+  ]
+}

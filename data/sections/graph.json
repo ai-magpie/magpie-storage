@@ -1,0 +1,87 @@
+{
+  "id": "graph",
+  "title": "图数据库",
+  "description": "以点边为一等公民，擅长多跳关系遍历与图分析。",
+  "items": [
+    {
+      "name": "Neo4j",
+      "url": "https://neo4j.com/",
+      "description": "最主流的图数据库，Cypher 查询语言与生态完善。"
+    },
+    {
+      "name": "NebulaGraph",
+      "url": "https://nebula-graph.io/",
+      "description": "国产分布式图库，支撑千亿级点边，nGQL 兼容 openCypher。"
+    },
+    {
+      "name": "JanusGraph",
+      "url": "https://janusgraph.org/",
+      "description": "可插拔后端的分布式图库，常与 Cassandra、HBase 组合。"
+    },
+    {
+      "name": "Apache TinkerPop",
+      "url": "https://tinkerpop.apache.org/",
+      "description": "图计算框架与 Gremlin 语言，图库互操作的通用层。"
+    },
+    {
+      "name": "TigerGraph",
+      "url": "https://www.tigergraph.com/",
+      "description": "主打深度链接分析与并行遍历的图平台。"
+    },
+    {
+      "name": "Memgraph",
+      "url": "https://memgraph.com/",
+      "description": "内存优先的图库，兼容 openCypher，适合实时场景。"
+    },
+    {
+      "name": "Dgraph",
+      "url": "https://dgraph.io/",
+      "description": "原生分布式图库，GraphQL 风格查询。"
+    },
+    {
+      "name": "Apache AGE",
+      "url": "https://age.apache.org/",
+      "description": "PostgreSQL 的图扩展，用 SQL 做主、Cypher 做图查询。"
+    },
+    {
+      "name": "Amazon Neptune",
+      "url": "https://aws.amazon.com/neptune/",
+      "description": "AWS 托管图库，同时支持属性图与 RDF。"
+    },
+    {
+      "name": "Azure Cosmos DB for Gremlin",
+      "url": "https://learn.microsoft.com/azure/cosmos-db/gremlin/",
+      "description": "Cosmos DB 的图接口，全球分布、按需扩展。"
+    },
+    {
+      "name": "HugeGraph",
+      "url": "https://hugegraph.apache.org/",
+      "description": "Apache 图库，支持 Gremlin 与多种后端存储。"
+    },
+    {
+      "name": "TuGraph",
+      "url": "https://tugraph.tech/",
+      "description": "蚂蚁开源的高性能图库，金融风控场景落地多。"
+    },
+    {
+      "name": "ArangoDB",
+      "url": "https://arango.ai/",
+      "description": "文档、图与 KV 一体的多模型数据库，AQL 统一查询。"
+    },
+    {
+      "name": "NetworkX",
+      "url": "https://networkx.org/",
+      "description": "Python 图算法库，离线分析与原型验证的常用工具。"
+    },
+    {
+      "name": "Apache Giraph",
+      "url": "https://giraph.apache.org/",
+      "description": "基于 Hadoop 的大规模图计算框架，BSP 模型。"
+    },
+    {
+      "name": "GraphScope",
+      "url": "https://graphscope.io/",
+      "description": "阿里的一站式图计算平台，集成存储、计算与算法。"
+    }
+  ]
+}

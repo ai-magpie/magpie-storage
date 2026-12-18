@@ -1,17 +1,17 @@
 {
-  "name": "magpie",
+  "name": "magpie-storage",
   "version": "0.1.0",
   "private": true,
-  "description": "A curated list of AI tools and resources, generated from data/.",
+  "description": "文件、对象、块到数据库、缓存与湖仓，按存储场景整理的一份清单。",
   "type": "module",
   "license": "MIT",
-  "author": "zhycn",
+  "author": "ai-magpie",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ai-magpie/magpie.git"
+    "url": "git+https://github.com/ai-magpie/magpie-storage.git"
   },
   "bugs": {
-    "url": "https://github.com/ai-magpie/magpie/issues"
+    "url": "https://github.com/ai-magpie/magpie-storage/issues"
   },
   "engines": {
     "node": ">=22.23.4",
@@ -44,5 +44,6 @@
     "prettier-plugin-astro": "^1.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
-  }
+  },
+  "homepage": "https://ai-magpie.github.io/magpie-storage/"
 }

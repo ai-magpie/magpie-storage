@@ -1,0 +1,97 @@
+{
+  "id": "search",
+  "title": "搜索引擎",
+  "description": "全文检索、日志检索与站内搜索，倒排索引为核心。",
+  "items": [
+    {
+      "name": "Elasticsearch",
+      "url": "https://www.elastic.co/elasticsearch/",
+      "description": "最主流的搜索与分析引擎，生态与插件最丰富。"
+    },
+    {
+      "name": "OpenSearch",
+      "url": "https://opensearch.org/",
+      "description": "AWS 主导的 Elasticsearch 分支，许可更宽松。"
+    },
+    {
+      "name": "Apache Solr",
+      "url": "https://solr.apache.org/",
+      "description": "老牌搜索平台，配置驱动、查询能力成熟。"
+    },
+    {
+      "name": "Apache Lucene",
+      "url": "https://lucene.apache.org/",
+      "description": "Java 搜索库，ES 与 Solr 共同的底层引擎。"
+    },
+    {
+      "name": "Meilisearch",
+      "url": "https://www.meilisearch.com/",
+      "description": "开箱即用的站内搜索，拼写容错与中文支持友好。"
+    },
+    {
+      "name": "Typesense",
+      "url": "https://typesense.org/",
+      "description": "轻量搜索服务，配置简单、延迟低。"
+    },
+    {
+      "name": "Quickwit",
+      "url": "https://quickwit.io/",
+      "description": "基于对象存储的日志搜索引擎，成本低、可弹性伸缩。"
+    },
+    {
+      "name": "Vespa",
+      "url": "https://vespa.ai/",
+      "description": "搜索与推荐一体的引擎，支持向量与结构化混检。"
+    },
+    {
+      "name": "Manticore Search",
+      "url": "https://manticoresearch.com/",
+      "description": "Sphinx 的继任者，单机即可支撑较高检索 QPS。"
+    },
+    {
+      "name": "ZincSearch",
+      "url": "https://zincsearch.com/",
+      "description": "轻量 ES 替代品，单二进制、资源占用低。"
+    },
+    {
+      "name": "Tantivy",
+      "url": "https://github.com/quickwit-oss/tantivy",
+      "description": "Rust 实现的全文索引库，嵌入式搜索的常用底座。"
+    },
+    {
+      "name": "Apache Doris 倒排索引",
+      "url": "https://doris.apache.org/docs/table-design/index/inverted-index",
+      "description": "在 OLAP 表上直接做全文检索，省去独立搜索引擎。"
+    },
+    {
+      "name": "Algolia",
+      "url": "https://www.algolia.com/",
+      "description": "托管搜索服务，前端集成与相关性调优体验好。"
+    },
+    {
+      "name": "Amazon OpenSearch Service",
+      "url": "https://aws.amazon.com/opensearch-service/",
+      "description": "AWS 托管 OpenSearch，免去集群运维。"
+    },
+    {
+      "name": "Azure AI Search",
+      "url": "https://azure.microsoft.com/products/ai-services/ai-search/",
+      "description": "Azure 托管检索服务，内置语义排序与向量检索。"
+    },
+    {
+      "name": "阿里云 Elasticsearch",
+      "url": "https://www.aliyun.com/product/bigdata/elasticsearch",
+      "description": "阿里云托管 ES，附带中文分词与日志场景模板。"
+    },
+    {
+      "name": "Sonic",
+      "url": "https://github.com/valeriansaliou/sonic",
+      "description": "极轻量的搜索后端，只做索引与补全，不做存储。"
+    },
+    {
+      "name": "Bleve",
+      "url": "https://blevesearch.com/",
+      "description": "Go 的全文索引库，适合嵌入到服务里。"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "object",
+  "title": "对象存储",
+  "description": "S3 兼容服务与云对象存储，存海量非结构化文件。",
+  "items": [
+    {
+      "name": "Amazon S3",
+      "url": "https://aws.amazon.com/s3/",
+      "description": "对象存储的行业基准，接口与语义被广泛兼容。"
+    },
+    {
+      "name": "MinIO",
+      "url": "https://min.io/",
+      "description": "S3 兼容的对象存储，单机即可起步，也可组集群。"
+    },
+    {
+      "name": "Ceph RADOS Gateway",
+      "url": "https://docs.ceph.com/en/latest/radosgw/",
+      "description": "Ceph 的对象网关，把统一存储集群暴露为 S3/Swift 接口。"
+    },
+    {
+      "name": "Versity Gateway",
+      "url": "https://github.com/versity/versitygw",
+      "description": "把 POSIX 文件系统暴露为 S3 接口，迁移老存储的捷径。"
+    },
+    {
+      "name": "Zenko",
+      "url": "https://www.zenko.io/",
+      "description": "跨云 S3 数据编排层，把多云对象存储统一成一个命名空间。"
+    },
+    {
+      "name": "Garage",
+      "url": "https://garagehq.deuxfleurs.fr/",
+      "description": "面向自建的轻量 S3 实现，节点要求低、易运维。"
+    },
+    {
+      "name": "OpenStack Swift",
+      "url": "https://docs.openstack.org/swift/latest/",
+      "description": "OpenStack 的对象存储组件，私有云场景常见。"
+    },
+    {
+      "name": "Aliyun OSS",
+      "url": "https://www.aliyun.com/product/oss",
+      "description": "阿里云对象存储，国内生态与工具链最完整。"
+    },
+    {
+      "name": "Tencent COS",
+      "url": "https://cloud.tencent.com/product/cos",
+      "description": "腾讯云对象存储，与 CDN、图片处理服务联动紧。"
+    },
+    {
+      "name": "Huawei OBS",
+      "url": "https://www.huaweicloud.com/product/obs.html",
+      "description": "华为云对象存储，政企与混合云场景较多。"
+    },
+    {
+      "name": "Google Cloud Storage",
+      "url": "https://cloud.google.com/storage",
+      "description": "GCP 对象存储，与 BigQuery、Dataflow 集成顺畅。"
+    },
+    {
+      "name": "Azure Blob Storage",
+      "url": "https://azure.microsoft.com/products/storage/blobs/",
+      "description": "Azure 对象存储，与企业 AD 和 Microsoft 生态结合紧。"
+    },
+    {
+      "name": "Cloudflare R2",
+      "url": "https://www.cloudflare.com/developer-platform/r2/",
+      "description": "S3 兼容且不收出口流量的对象存储。"
+    },
+    {
+      "name": "Backblaze B2",
+      "url": "https://www.backblaze.com/cloud-storage",
+      "description": "低价对象存储，常与 CDN 组合做冷热分层。"
+    },
+    {
+      "name": "Wasabi",
+      "url": "https://wasabi.com/",
+      "description": "无出口费用的热存储，定位 S3 的廉价替代。"
+    },
+    {
+      "name": "Tigris",
+      "url": "https://www.tigrisdata.com/",
+      "description": "全球分布的对象存储，主打低延迟与免运维。"
+    },
+    {
+      "name": "rclone",
+      "url": "https://rclone.org/",
+      "description": "多云对象存储同步与迁移工具，几乎支持所有厂商。"
+    },
+    {
+      "name": "s5cmd",
+      "url": "https://github.com/peak/s5cmd",
+      "description": "高并发的 S3 命令行客户端，批量传输比 aws cli 快。"
+    },
+    {
+      "name": "AWS CLI",
+      "url": "https://aws.amazon.com/cli/",
+      "description": "官方命令行工具，S3 兼容服务的通用验证手段。"
+    },
+    {
+      "name": "Cyberduck",
+      "url": "https://cyberduck.io/",
+      "description": "图形化对象存储客户端，支持 S3、WebDAV 与多种云。"
+    },
+    {
+      "name": "Apache Libcloud",
+      "url": "https://libcloud.apache.org/",
+      "description": "多云存储统一 API 库，用于屏蔽厂商差异。"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "streaming",
+  "title": "消息与流存储",
+  "description": "消息队列与事件日志，削峰、解耦与可回溯消费。",
+  "items": [
+    {
+      "name": "Apache Kafka",
+      "url": "https://kafka.apache.org/",
+      "description": "分布式事件日志的事实标准，高吞吐且支持回溯重放。"
+    },
+    {
+      "name": "Redpanda",
+      "url": "https://redpanda.com/",
+      "description": "Kafka 协议兼容的单二进制实现，去掉了 JVM 与 ZooKeeper。"
+    },
+    {
+      "name": "Apache Pulsar",
+      "url": "https://pulsar.apache.org/",
+      "description": "存算分离的消息与流平台，支持多租户与分层存储。"
+    },
+    {
+      "name": "Apache RocketMQ",
+      "url": "https://rocketmq.apache.org/",
+      "description": "阿里开源的消息中间件，事务消息与顺序消息成熟。"
+    },
+    {
+      "name": "RabbitMQ",
+      "url": "https://www.rabbitmq.com/",
+      "description": "AMQP 消息队列，路由灵活、管理界面完善。"
+    },
+    {
+      "name": "NATS JetStream",
+      "url": "https://nats.io/",
+      "description": "轻量消息系统，带持久化与流式语义，运维极简。"
+    },
+    {
+      "name": "Apache ActiveMQ Artemis",
+      "url": "https://activemq.apache.org/components/artemis/",
+      "description": "JMS 兼容的消息中间件，企业集成场景常见。"
+    },
+    {
+      "name": "Amazon MSK",
+      "url": "https://aws.amazon.com/msk/",
+      "description": "AWS 托管 Kafka，保留完整 API 与生态工具。"
+    },
+    {
+      "name": "Amazon Kinesis",
+      "url": "https://aws.amazon.com/kinesis/",
+      "description": "AWS 的流式数据服务，按分片扩展、无需自建。"
+    },
+    {
+      "name": "Amazon SQS",
+      "url": "https://aws.amazon.com/sqs/",
+      "description": "全托管队列，简单可靠，适合任务分发。"
+    },
+    {
+      "name": "Google Pub/Sub",
+      "url": "https://cloud.google.com/pubsub",
+      "description": "GCP 的托管消息服务，全球分布、自动扩缩。"
+    },
+    {
+      "name": "Azure Event Hubs",
+      "url": "https://azure.microsoft.com/products/event-hubs/",
+      "description": "Azure 的事件流服务，Kafka 协议可直接接入。"
+    },
+    {
+      "name": "Azure Service Bus",
+      "url": "https://azure.microsoft.com/products/service-bus/",
+      "description": "Azure 的企业消息服务，支持事务与会话。"
+    },
+    {
+      "name": "阿里云 Kafka",
+      "url": "https://www.aliyun.com/product/kafka",
+      "description": "阿里云托管 Kafka，与云上数据链路打通。"
+    },
+    {
+      "name": "腾讯云 CKafka",
+      "url": "https://cloud.tencent.com/product/ckafka",
+      "description": "腾讯云托管 Kafka，兼容开源协议。"
+    },
+    {
+      "name": "Apache Flink",
+      "url": "https://flink.apache.org/",
+      "description": "流批一体的计算引擎，与各类消息存储对接。"
+    },
+    {
+      "name": "Apache Pulsar 分层存储",
+      "url": "https://pulsar.apache.org/docs/tiered-storage-overview/",
+      "description": "把冷数据卸载到对象存储，用低成本保留长历史。"
+    },
+    {
+      "name": "Debezium",
+      "url": "https://debezium.io/",
+      "description": "CDC 采集并写入 Kafka，变更事件的标准入口。"
+    },
+    {
+      "name": "Apache BookKeeper",
+      "url": "https://bookkeeper.apache.org/",
+      "description": "低延迟持久化日志存储，Pulsar 的底层。"
+    },
+    {
+      "name": "ZeroMQ",
+      "url": "https://zeromq.org/",
+      "description": "轻量消息库，无 broker 的通信模式，适合内部组件。"
+    },
+    {
+      "name": "NSQ",
+      "url": "https://nsq.io/",
+      "description": "Go 实现的分布式消息平台，部署与运维都很轻。"
+    }
+  ]
+}

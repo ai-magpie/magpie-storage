@@ -1,0 +1,97 @@
+{
+  "id": "distributed-db",
+  "title": "分布式数据库",
+  "description": "分库分表、NewSQL 与 HTAP，解决单机容量与写入上限。",
+  "items": [
+    {
+      "name": "TiDB",
+      "url": "https://github.com/pingcap/tidb",
+      "description": "计算存储分离的 HTAP 数据库，MySQL 生态兼容好。"
+    },
+    {
+      "name": "OceanBase",
+      "url": "https://github.com/oceanbase/oceanbase",
+      "description": "原生分布式数据库，单机部署也可用，压缩率高。"
+    },
+    {
+      "name": "CockroachDB",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "兼容 PostgreSQL 协议的分布式 SQL，跨区强一致、存活免人工。"
+    },
+    {
+      "name": "Apache ShardingSphere",
+      "url": "https://shardingsphere.apache.org/",
+      "description": "分库分表与数据加密中间件，不改应用即可横向扩展。"
+    },
+    {
+      "name": "Vitess",
+      "url": "https://vitess.io/",
+      "description": "MySQL 集群编排层，YouTube 大规模分片方案。"
+    },
+    {
+      "name": "MyCat",
+      "url": "https://github.com/MyCATApache/Mycat2",
+      "description": "国产 MySQL 分片中间件，配置驱动、上手快。"
+    },
+    {
+      "name": "ProxySQL",
+      "url": "https://github.com/sysown/proxysql",
+      "description": "高性能 MySQL 代理，承担路由、读写分离与故障切换。"
+    },
+    {
+      "name": "Citus",
+      "url": "https://www.citusdata.com/",
+      "description": "PostgreSQL 分布式扩展，按分片键水平扩展。"
+    },
+    {
+      "name": "PolarDB-X",
+      "url": "https://www.alibabacloud.com/product/polardb-x",
+      "description": "阿里云分布式关系库，兼容 MySQL 并支持自动分片。"
+    },
+    {
+      "name": "TDSQL",
+      "url": "https://cloud.tencent.com/product/tdsql",
+      "description": "腾讯分布式数据库，金融核心系统落地案例多。"
+    },
+    {
+      "name": "GoldenDB",
+      "url": "https://www.goldendb.com/",
+      "description": "中兴的分布式数据库，银行核心场景常用。"
+    },
+    {
+      "name": "Spanner",
+      "url": "https://cloud.google.com/spanner",
+      "description": "全球强一致的托管数据库，TrueTime 的代表实现。"
+    },
+    {
+      "name": "MariaDB MaxScale",
+      "url": "https://mariadb.com/kb/en/maxscale/",
+      "description": "MySQL 与 MariaDB 的数据库代理，做路由、分片与读写分离。"
+    },
+    {
+      "name": "Apache Geode",
+      "url": "https://geode.apache.org/",
+      "description": "低延迟分布式数据网格，源自 GemFire。"
+    },
+    {
+      "name": "VoltDB",
+      "url": "https://voltactivedata.com/",
+      "description": "内存式流处理数据库，主打极高事务吞吐。"
+    },
+    {
+      "name": "YugabyteDB",
+      "url": "https://github.com/yugabyte/yugabyte-db",
+      "description": "开源分布式 SQL，支持跨云多区域部署。"
+    },
+    {
+      "name": "TiFlash",
+      "url": "https://docs.pingcap.com/tidb/stable/tiflash-overview",
+      "description": "TiDB 的列存副本，让 HTAP 的 AP 侧独立扩展。"
+    },
+    {
+      "name": "Apache Ignite 集群",
+      "url": "https://ignite.apache.org/docs/latest/",
+      "description": "Ignite 的集群部署与分布式 SQL 文档入口。"
+    }
+  ]
+}

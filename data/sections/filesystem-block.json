@@ -1,0 +1,127 @@
+{
+  "id": "filesystem-block",
+  "title": "文件系统与块存储",
+  "description": "本地与分布式文件系统、块设备与云盘，提供 POSIX 或裸块语义。",
+  "items": [
+    {
+      "name": "ext4",
+      "url": "https://docs.kernel.org/filesystems/ext4/",
+      "description": "Linux 默认文件系统，稳定、工具链成熟。"
+    },
+    {
+      "name": "XFS",
+      "url": "https://docs.kernel.org/filesystems/xfs/index.html",
+      "description": "大文件与高并发写入表现好，RHEL 系默认选择。"
+    },
+    {
+      "name": "Btrfs",
+      "url": "https://btrfs.readthedocs.io/",
+      "description": "内置快照、校验和与子卷，适合自建 NAS。"
+    },
+    {
+      "name": "OpenZFS",
+      "url": "https://openzfs.org/",
+      "description": "写时复制文件系统，端到端校验和与快照能力最强。"
+    },
+    {
+      "name": "bcachefs",
+      "url": "https://bcachefs.org/",
+      "description": "新一代写时复制文件系统，已进入 Linux 主线。"
+    },
+    {
+      "name": "NFS",
+      "url": "https://docs.kernel.org/filesystems/nfs/",
+      "description": "网络文件系统协议与内核实现，跨主机共享的基础。"
+    },
+    {
+      "name": "Samba",
+      "url": "https://www.samba.org/",
+      "description": "SMB/CIFS 的开源实现，与 Windows 互操作的首选。"
+    },
+    {
+      "name": "HDFS",
+      "url": "https://hadoop.apache.org/",
+      "description": "Hadoop 分布式文件系统，大数据批处理的存储底座。"
+    },
+    {
+      "name": "Apache Ozone",
+      "url": "https://ozone.apache.org/",
+      "description": "HDFS 的对象化替代，解决小文件与海量命名空间问题。"
+    },
+    {
+      "name": "Ceph",
+      "url": "https://ceph.io/",
+      "description": "统一分布式存储，同时提供块、文件与对象三种接口。"
+    },
+    {
+      "name": "CephFS",
+      "url": "https://docs.ceph.com/en/latest/cephfs/",
+      "description": "Ceph 的 POSIX 文件系统接口，适合共享目录场景。"
+    },
+    {
+      "name": "JuiceFS",
+      "url": "https://juicefs.com/",
+      "description": "基于对象存储的 POSIX 文件系统，元数据可放 Redis 或 PostgreSQL。"
+    },
+    {
+      "name": "SeaweedFS",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "description": "轻量分布式文件与对象存储，擅长海量小文件。"
+    },
+    {
+      "name": "GlusterFS",
+      "url": "https://www.gluster.org/",
+      "description": "无中心架构的分布式文件系统，部署简单。"
+    },
+    {
+      "name": "Lustre",
+      "url": "https://www.lustre.org/",
+      "description": "HPC 领域的主流并行文件系统，聚合带宽极高。"
+    },
+    {
+      "name": "CubeFS",
+      "url": "https://cubefs.io/",
+      "description": "京东开源的分布式文件系统，兼容 S3 与 HDFS 接口。"
+    },
+    {
+      "name": "Curve",
+      "url": "https://github.com/opencurve/curve",
+      "description": "网易开源的分布式块与文件存储，面向云原生场景。"
+    },
+    {
+      "name": "Alluxio",
+      "url": "https://www.alluxio.io/",
+      "description": "数据编排层，为计算框架缓存远端存储的数据。"
+    },
+    {
+      "name": "Longhorn",
+      "url": "https://longhorn.io/",
+      "description": "Kubernetes 原生块存储，副本与快照开箱可用。"
+    },
+    {
+      "name": "OpenEBS",
+      "url": "https://openebs.io/",
+      "description": "容器化块存储，提供多种本地与复制引擎。"
+    },
+    {
+      "name": "Rook",
+      "url": "https://rook.io/",
+      "description": "Ceph 的 Kubernetes Operator，把分布式存储带进集群。"
+    },
+    {
+      "name": "LINSTOR",
+      "url": "https://linbit.com/linstor/",
+      "description": "软件定义块存储，基于 DRBD 做跨节点复制。"
+    },
+    {
+      "name": "TrueNAS",
+      "url": "https://www.truenas.com/",
+      "description": "开源自建 NAS 系统，ZFS 能力完整。"
+    },
+    {
+      "name": "OpenMediaVault",
+      "url": "https://www.openmediavault.org/",
+      "description": "轻量 NAS 系统，适合家用与小团队。"
+    }
+  ]
+}

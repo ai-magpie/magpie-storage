@@ -1,0 +1,117 @@
+{
+  "id": "backup",
+  "title": "备份与容灾",
+  "description": "备份、快照、归档与多活，保证数据可恢复、业务不中断。",
+  "items": [
+    {
+      "name": "restic",
+      "url": "https://restic.net/",
+      "description": "去重加密的备份工具，后端可接 S3、SFTP 等多种存储。"
+    },
+    {
+      "name": "BorgBackup",
+      "url": "https://www.borgbackup.org/",
+      "description": "去重压缩的备份工具，本地与远端仓库都支持。"
+    },
+    {
+      "name": "Kopia",
+      "url": "https://kopia.io/",
+      "description": "跨平台快照备份，加密去重、带图形界面。"
+    },
+    {
+      "name": "Velero",
+      "url": "https://velero.io/",
+      "description": "Kubernetes 集群备份与迁移，对象存储作为仓库。"
+    },
+    {
+      "name": "Kasten K10",
+      "url": "https://kasten.io/",
+      "description": "面向 Kubernetes 的数据保护平台，策略化备份与恢复。"
+    },
+    {
+      "name": "Bacula",
+      "url": "https://www.bacula.org/",
+      "description": "企业级开源备份系统，支持磁带与异地容灾。"
+    },
+    {
+      "name": "Amanda",
+      "url": "https://www.amanda.org/",
+      "description": "老牌网络备份工具，配置简单、长期验证过。"
+    },
+    {
+      "name": "Duplicity",
+      "url": "https://duplicity.gitlab.io/",
+      "description": "增量加密备份，常与云存储配合做异地副本。"
+    },
+    {
+      "name": "Rclone Sync",
+      "url": "https://rclone.org/commands/rclone_sync/",
+      "description": "用对象存储做异地副本，跨云备份的通用手段。"
+    },
+    {
+      "name": "pgBackRest",
+      "url": "https://pgbackrest.org/",
+      "description": "PostgreSQL 备份恢复工具，支持增量与并行。"
+    },
+    {
+      "name": "XtraBackup",
+      "url": "https://docs.percona.com/percona-xtrabackup/",
+      "description": "MySQL 热备份工具，不停机做全量与增量。"
+    },
+    {
+      "name": "mysqldump",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html",
+      "description": "MySQL 逻辑备份的官方工具，小库与结构导出足够。"
+    },
+    {
+      "name": "Veeam Backup & Replication",
+      "url": "https://www.veeam.com/",
+      "description": "商业备份平台，虚拟化与云工作负载覆盖广。"
+    },
+    {
+      "name": "Commvault",
+      "url": "https://www.commvault.com/",
+      "description": "企业级数据保护套件，合规与磁带归档能力强。"
+    },
+    {
+      "name": "AWS Backup",
+      "url": "https://aws.amazon.com/backup/",
+      "description": "AWS 的统一备份服务，策略化覆盖多种资源。"
+    },
+    {
+      "name": "Azure Backup",
+      "url": "https://azure.microsoft.com/products/backup/",
+      "description": "Azure 的备份服务，与虚拟机、文件服务集成。"
+    },
+    {
+      "name": "Amazon S3 Glacier",
+      "url": "https://aws.amazon.com/s3/storage-classes/glacier/",
+      "description": "极低成本归档存储，适合合规留存与冷数据。"
+    },
+    {
+      "name": "Ceph 快照与镜像",
+      "url": "https://docs.ceph.com/en/latest/rbd/rbd-snapshot/",
+      "description": "块设备的快照与跨集群镜像，自建容灾的基础能力。"
+    },
+    {
+      "name": "DRBD",
+      "url": "https://linbit.com/drbd/",
+      "description": "块级同步复制，双机高可用的经典方案。"
+    },
+    {
+      "name": "Keepalived",
+      "url": "https://www.keepalived.org/",
+      "description": "VIP 漂移与健康检查，配合复制实现自动切换。"
+    },
+    {
+      "name": "Kubernetes VolumeSnapshot",
+      "url": "https://kubernetes.io/docs/concepts/storage/volume-snapshots/",
+      "description": "CSI 快照的标准接口，集群级数据保护的基础。"
+    },
+    {
+      "name": "Azure Site Recovery",
+      "url": "https://azure.microsoft.com/products/site-recovery/",
+      "description": "Azure 的整机复制与容灾编排服务。"
+    }
+  ]
+}

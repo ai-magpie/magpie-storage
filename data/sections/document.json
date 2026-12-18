@@ -1,0 +1,77 @@
+{
+  "id": "document",
+  "title": "文档数据库",
+  "description": "以 JSON/BSON 文档为单位存取，schema 灵活。",
+  "items": [
+    {
+      "name": "MongoDB",
+      "url": "https://www.mongodb.com/",
+      "description": "最主流的文档数据库，查询与聚合能力完整。"
+    },
+    {
+      "name": "Couchbase",
+      "url": "https://www.couchbase.com/",
+      "description": "文档库兼缓存，内存优先架构、支持 N1QL。"
+    },
+    {
+      "name": "Apache CouchDB",
+      "url": "https://couchdb.apache.org/",
+      "description": "以 HTTP 与复制见长的文档库，离线同步场景好用。"
+    },
+    {
+      "name": "FerretDB",
+      "url": "https://github.com/FerretDB/FerretDB",
+      "description": "把 PostgreSQL 包装成 MongoDB 协议，规避许可风险。"
+    },
+    {
+      "name": "Amazon DocumentDB",
+      "url": "https://aws.amazon.com/documentdb/",
+      "description": "AWS 的托管文档库，兼容 MongoDB 驱动。"
+    },
+    {
+      "name": "Azure Cosmos DB for MongoDB",
+      "url": "https://learn.microsoft.com/azure/cosmos-db/mongodb/",
+      "description": "Cosmos DB 的 MongoDB 兼容接口，全球分布。"
+    },
+    {
+      "name": "RethinkDB",
+      "url": "https://rethinkdb.com/",
+      "description": "支持实时订阅推送的文档库，社区仍在维护。"
+    },
+    {
+      "name": "PouchDB",
+      "url": "https://pouchdb.com/",
+      "description": "浏览器端文档库，与 CouchDB 双向同步。"
+    },
+    {
+      "name": "LokiJS",
+      "url": "https://github.com/techfort/LokiJS",
+      "description": "纯 JavaScript 的内存文档库，可持久化为 JSON。"
+    },
+    {
+      "name": "Firestore",
+      "url": "https://firebase.google.com/docs/firestore",
+      "description": "Google 的托管文档库，实时同步与离线缓存内置。"
+    },
+    {
+      "name": "SurrealDB",
+      "url": "https://surrealdb.com/",
+      "description": "融合文档、图与关系模型的多模型数据库。"
+    },
+    {
+      "name": "EdgeDB",
+      "url": "https://www.geldata.com/",
+      "description": "基于 PostgreSQL 的对象型数据库，schema 与查询语言更现代。"
+    },
+    {
+      "name": "MongoDB Atlas",
+      "url": "https://www.mongodb.com/atlas",
+      "description": "MongoDB 官方托管服务，多区域与搜索能力开箱可用。"
+    },
+    {
+      "name": "RxDB",
+      "url": "https://rxdb.info/",
+      "description": "前端离线优先数据库，支持多端复制。"
+    }
+  ]
+}

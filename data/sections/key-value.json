@@ -1,0 +1,87 @@
+{
+  "id": "key-value",
+  "title": "键值存储",
+  "description": "按 key 定位的分布式 KV、协调服务与配置存储。",
+  "items": [
+    {
+      "name": "etcd",
+      "url": "https://etcd.io/",
+      "description": "强一致的分布式 KV，Kubernetes 的元数据底座。"
+    },
+    {
+      "name": "Consul",
+      "url": "https://www.consul.io/",
+      "description": "服务发现与配置存储，内置 KV、健康检查与多数据中心。"
+    },
+    {
+      "name": "Apache ZooKeeper",
+      "url": "https://zookeeper.apache.org/",
+      "description": "分布式协调服务，配置、选主与锁的老牌选择。"
+    },
+    {
+      "name": "Nacos",
+      "url": "https://nacos.io/",
+      "description": "阿里开源的配置与注册中心，KV 配置与动态推送。"
+    },
+    {
+      "name": "Apache Apollo",
+      "url": "https://www.apolloconfig.com/",
+      "description": "携程开源的配置中心，灰度发布与环境隔离。"
+    },
+    {
+      "name": "Aerospike",
+      "url": "https://aerospike.com/",
+      "description": "面向广告与风控的 KV 数据库，混合内存架构、延迟稳定。"
+    },
+    {
+      "name": "Amazon DynamoDB",
+      "url": "https://aws.amazon.com/dynamodb/",
+      "description": "全托管 KV 与文档库，按请求计费、自动扩缩。"
+    },
+    {
+      "name": "Azure Cosmos DB",
+      "url": "https://azure.microsoft.com/products/cosmos-db/",
+      "description": "多模型全球分布数据库，提供多种一致性档位。"
+    },
+    {
+      "name": "TiKV",
+      "url": "https://tikv.org/",
+      "description": "分布式事务 KV，TiDB 的存储层，也可独立使用。"
+    },
+    {
+      "name": "FoundationDB",
+      "url": "https://www.foundationdb.org/",
+      "description": "有序 KV 事务层，常作为上层数据库的底座。"
+    },
+    {
+      "name": "Riak KV",
+      "url": "https://riak.com/products/riak-kv/",
+      "description": "高可用的去中心化 KV，读写可用性优先。"
+    },
+    {
+      "name": "Oracle NoSQL Database",
+      "url": "https://www.oracle.com/database/nosql/",
+      "description": "Oracle 的分布式 KV，与商业支持体系配套。"
+    },
+    {
+      "name": "Project Voldemort",
+      "url": "https://www.project-voldemort.com/",
+      "description": "LinkedIn 开源的分布式 KV，Dynamo 风格的早期实现。"
+    },
+    {
+      "name": "Redka",
+      "url": "https://github.com/nalgeon/redka",
+      "description": "用 SQLite 实现 Redis 协议，小项目免运维的选择。"
+    },
+    {
+      "name": "阿里云 Tablestore",
+      "url": "https://www.aliyun.com/product/ots",
+      "description": "阿里云的多模型 KV 服务，宽表与二级索引齐备。"
+    },
+    {
+      "name": "腾讯云 TcaplusDB",
+      "url": "https://cloud.tencent.com/product/tcaplusdb",
+      "description": "腾讯的分布式 KV，游戏与泛互联网场景常用。"
+    }
+  ]
+}

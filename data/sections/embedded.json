@@ -1,0 +1,107 @@
+{
+  "id": "embedded",
+  "title": "嵌入式存储",
+  "description": "进程内、免运维的本地引擎，单机与端侧场景。",
+  "items": [
+    {
+      "name": "RocksDB",
+      "url": "https://rocksdb.org/",
+      "description": "LSM 引擎，写放大可控、生态广，多数分布式库的底座。"
+    },
+    {
+      "name": "LevelDB",
+      "url": "https://github.com/google/leveldb",
+      "description": "RocksDB 的前身，代码精简、适合学习 LSM 实现。"
+    },
+    {
+      "name": "SQLite",
+      "url": "https://sqlite.org/",
+      "description": "单文件关系库，零配置、跨平台，端侧与测试首选。"
+    },
+    {
+      "name": "DuckDB",
+      "url": "https://duckdb.org/",
+      "description": "进程内列式分析库，直接查 Parquet、CSV 与 Arrow。"
+    },
+    {
+      "name": "LMDB",
+      "url": "https://www.symas.com/lmdb",
+      "description": "内存映射 B+ 树，读性能极高、支持多进程并发读。"
+    },
+    {
+      "name": "Berkeley DB",
+      "url": "https://www.oracle.com/database/technologies/related/berkeleydb.html",
+      "description": "嵌入式 KV 的元老，大量传统软件仍依赖它。"
+    },
+    {
+      "name": "H2 Database",
+      "url": "https://h2database.com/",
+      "description": "纯 Java 嵌入式数据库，测试与本地开发常用。"
+    },
+    {
+      "name": "Apache Derby",
+      "url": "https://db.apache.org/derby/",
+      "description": "JDK 曾内置的嵌入式关系库，标准兼容性好。"
+    },
+    {
+      "name": "HSQLDB",
+      "url": "https://hsqldb.org/",
+      "description": "轻量 Java 嵌入式库，内存模式启动快。"
+    },
+    {
+      "name": "MapDB",
+      "url": "https://github.com/jankotek/mapdb",
+      "description": "Java 的磁盘与堆外并发集合，像用 Map 一样持久化。"
+    },
+    {
+      "name": "Chronicle Map",
+      "url": "https://github.com/OpenHFT/Chronicle-Map",
+      "description": "堆外可持久化 KV，进程间共享、延迟极低。"
+    },
+    {
+      "name": "Xodus",
+      "url": "https://github.com/JetBrains/xodus",
+      "description": "JetBrains 的嵌入式 KV，支持事务与快照。"
+    },
+    {
+      "name": "Apache Lucene",
+      "url": "https://lucene.apache.org/core/",
+      "description": "嵌入式全文索引库，可独立用于本地搜索。"
+    },
+    {
+      "name": "BadgerDB",
+      "url": "https://github.com/dgraph-io/badger",
+      "description": "Go 的嵌入式 KV，针对 SSD 优化。"
+    },
+    {
+      "name": "Pebble",
+      "url": "https://github.com/cockroachdb/pebble",
+      "description": "CockroachDB 的 RocksDB 替代实现，纯 Go、可控性强。"
+    },
+    {
+      "name": "sled",
+      "url": "https://github.com/spacejam/sled",
+      "description": "Rust 的嵌入式 KV，API 简洁、无异步负担。"
+    },
+    {
+      "name": "Realm",
+      "url": "https://realm.io/",
+      "description": "移动端对象数据库，跨平台同步能力好。"
+    },
+    {
+      "name": "ObjectBox",
+      "url": "https://objectbox.io/",
+      "description": "面向移动与 IoT 的高性能嵌入式库。"
+    },
+    {
+      "name": "UnQLite",
+      "url": "https://unqlite.org/",
+      "description": "嵌入式文档库，单文件、可嵌入 C 程序。"
+    },
+    {
+      "name": "ForestDB",
+      "url": "https://github.com/couchbase/forestdb",
+      "description": "Couchbase 的 KV 存储引擎，基于 HB+Trie 索引。"
+    }
+  ]
+}

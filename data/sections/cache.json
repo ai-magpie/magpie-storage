@@ -1,0 +1,142 @@
+{
+  "id": "cache",
+  "title": "缓存",
+  "description": "本地、分布式与多级缓存，用更贵的介质换延迟。",
+  "items": [
+    {
+      "name": "Redis",
+      "url": "https://redis.io/",
+      "description": "分布式缓存的默认选择，数据结构与生态最完整。"
+    },
+    {
+      "name": "Redis Cluster",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/scaling/",
+      "description": "Redis 官方分片方案，解决单机容量与吞吐上限。"
+    },
+    {
+      "name": "Valkey",
+      "url": "https://valkey.io/",
+      "description": "Redis 的开源分支，由 Linux 基金会托管，协议兼容。"
+    },
+    {
+      "name": "KeyDB",
+      "url": "https://docs.keydb.dev/",
+      "description": "多线程 Redis 分支，单机吞吐更高。"
+    },
+    {
+      "name": "Dragonfly",
+      "url": "https://www.dragonflydb.io/",
+      "description": "多线程 Redis 兼容存储，单机可跑满硬件。"
+    },
+    {
+      "name": "Garnet",
+      "url": "https://microsoft.github.io/garnet/",
+      "description": "微软开源的远程缓存，兼容 Redis 协议、延迟低。"
+    },
+    {
+      "name": "Memcached",
+      "url": "https://memcached.org/",
+      "description": "纯内存 KV 缓存，多线程、部署简单。"
+    },
+    {
+      "name": "Twemproxy",
+      "url": "https://github.com/twitter/twemproxy",
+      "description": "Memcached 与 Redis 的代理分片层，轻量稳定。"
+    },
+    {
+      "name": "Codis",
+      "url": "https://github.com/CodisLabs/codis",
+      "description": "Redis 集群代理方案，国内大规模落地经验多。"
+    },
+    {
+      "name": "Tendis",
+      "url": "https://github.com/Tencent/Tendis",
+      "description": "腾讯的持久化 Redis 兼容存储，兼顾缓存与落盘。"
+    },
+    {
+      "name": "Caffeine",
+      "url": "https://github.com/ben-manes/caffeine",
+      "description": "高性能本地缓存库，W-TinyLFU 淘汰策略命中率高。"
+    },
+    {
+      "name": "Guava Cache",
+      "url": "https://github.com/google/guava",
+      "description": "Guava 自带的本地缓存，API 简单、够用。"
+    },
+    {
+      "name": "Ehcache",
+      "url": "https://www.ehcache.org/",
+      "description": "老牌 Java 缓存，支持堆内堆外与磁盘多级。"
+    },
+    {
+      "name": "OHC",
+      "url": "https://github.com/snazy/ohc",
+      "description": "堆外缓存库，适合大容量低延迟的本地缓存。"
+    },
+    {
+      "name": "JetCache",
+      "url": "https://github.com/alibaba/jetcache",
+      "description": "阿里开源的多级缓存框架，注解式接入、支持本地加远程。"
+    },
+    {
+      "name": "J2Cache",
+      "url": "https://gitee.com/ld/J2Cache",
+      "description": "两级缓存框架，本地缓存与 Redis 组合，带广播失效。"
+    },
+    {
+      "name": "Spring Cache",
+      "url": "https://docs.spring.io/spring-framework/reference/integration/cache.html",
+      "description": "Spring 的缓存抽象，注解切换底层实现。"
+    },
+    {
+      "name": "Apache Ignite",
+      "url": "https://ignite.apache.org/",
+      "description": "内存数据网格，可作分布式缓存与计算层。"
+    },
+    {
+      "name": "Hazelcast",
+      "url": "https://hazelcast.com/",
+      "description": "分布式内存网格，提供近缓存与多集群复制。"
+    },
+    {
+      "name": "Infinispan",
+      "url": "https://infinispan.org/",
+      "description": "Red Hat 的分布式缓存与数据网格，支持持久化。"
+    },
+    {
+      "name": "Varnish",
+      "url": "https://varnish-cache.org/",
+      "description": "HTTP 反向代理缓存，动态内容加速的经典方案。"
+    },
+    {
+      "name": "Nginx Proxy Cache",
+      "url": "https://nginx.org/en/docs/http/ngx_http_proxy_module.html",
+      "description": "Nginx 内置的响应缓存，静态与半静态内容够用。"
+    },
+    {
+      "name": "Squid",
+      "url": "https://www.squid-cache.org/",
+      "description": "正向与反向代理缓存，企业出口缓存常用。"
+    },
+    {
+      "name": "Apache Traffic Server",
+      "url": "https://trafficserver.apache.org/",
+      "description": "高性能 CDN 缓存服务器，支撑大规模边缘分发。"
+    },
+    {
+      "name": "Cloudflare CDN",
+      "url": "https://www.cloudflare.com/cdn/",
+      "description": "全球边缘缓存与加速，配置项少、上手快。"
+    },
+    {
+      "name": "Amazon CloudFront",
+      "url": "https://aws.amazon.com/cloudfront/",
+      "description": "AWS 的 CDN，与 S3、Lambda@Edge 深度集成。"
+    },
+    {
+      "name": "阿里云 CDN",
+      "url": "https://www.aliyun.com/product/cdn",
+      "description": "国内节点覆盖广，与 OSS 回源配置简单。"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "cloud",
+  "title": "云厂商存储",
+  "description": "各云厂商的托管存储服务，按块、文件、对象与边缘对照。",
+  "items": [
+    {
+      "name": "AWS Storage",
+      "url": "https://aws.amazon.com/products/storage/",
+      "description": "S3、EBS、EFS、FSx 等存储产品总览，品类最全。"
+    },
+    {
+      "name": "Azure Storage",
+      "url": "https://azure.microsoft.com/products/category/storage/",
+      "description": "Blob、Disk、Files、Queue 等托管存储的服务入口。"
+    },
+    {
+      "name": "Google Cloud 存储总览",
+      "url": "https://cloud.google.com/products/storage",
+      "description": "GCS、Persistent Disk、Filestore 的产品索引。"
+    },
+    {
+      "name": "阿里云 NAS",
+      "url": "https://www.aliyun.com/product/nas",
+      "description": "阿里云托管文件存储，多计算节点共享同一目录。"
+    },
+    {
+      "name": "腾讯云 CFS",
+      "url": "https://cloud.tencent.com/product/cfs",
+      "description": "腾讯云托管文件存储，支持 NFS 与 CIFS 协议。"
+    },
+    {
+      "name": "华为云 SFS",
+      "url": "https://www.huaweicloud.com/product/sfs.html",
+      "description": "华为云弹性文件服务，按需扩容的共享存储。"
+    },
+    {
+      "name": "Oracle Cloud Storage",
+      "url": "https://www.oracle.com/cloud/storage/",
+      "description": "OCI 的对象、块与文件存储，价格常低于头部云。"
+    },
+    {
+      "name": "IBM Cloud Object Storage",
+      "url": "https://www.ibm.com/products/cloud-object-storage",
+      "description": "IBM 的对象存储，金融与合规场景使用较多。"
+    },
+    {
+      "name": "Amazon EFS",
+      "url": "https://aws.amazon.com/efs/",
+      "description": "托管 NFS 文件系统，多实例共享目录。"
+    },
+    {
+      "name": "Azure Files",
+      "url": "https://azure.microsoft.com/products/storage/files/",
+      "description": "托管 SMB/NFS 文件共享，与 AD 鉴权集成。"
+    },
+    {
+      "name": "Google Filestore",
+      "url": "https://cloud.google.com/filestore",
+      "description": "托管 NFS 服务，适合迁移传统文件型应用。"
+    },
+    {
+      "name": "DigitalOcean Spaces",
+      "url": "https://www.digitalocean.com/products/spaces",
+      "description": "S3 兼容的简单对象存储，定价透明。"
+    },
+    {
+      "name": "Linode Object Storage",
+      "url": "https://www.linode.com/products/object-storage/",
+      "description": "Akamai 旗下的 S3 兼容对象存储，小团队友好。"
+    },
+    {
+      "name": "Vultr Object Storage",
+      "url": "https://www.vultr.com/products/object-storage/",
+      "description": "S3 兼容对象存储，按区域可选、接入简单。"
+    },
+    {
+      "name": "Scaleway Object Storage",
+      "url": "https://www.scaleway.com/en/object-storage/",
+      "description": "欧洲区域的对象存储，数据驻留合规友好。"
+    },
+    {
+      "name": "Cloudflare D1",
+      "url": "https://developers.cloudflare.com/d1/",
+      "description": "边缘 SQLite 数据库，配合 Workers 做就近读写。"
+    },
+    {
+      "name": "Cloudflare KV",
+      "url": "https://developers.cloudflare.com/kv/",
+      "description": "边缘键值存储，适合配置与低频写的会话数据。"
+    },
+    {
+      "name": "Cloudflare Durable Objects",
+      "url": "https://developers.cloudflare.com/durable-objects/",
+      "description": "带强一致存储的边缘有状态对象，做协同与计数。"
+    },
+    {
+      "name": "PlanetScale",
+      "url": "https://planetscale.com/",
+      "description": "基于 Vitess 的托管 MySQL，支持无阻塞 schema 变更。"
+    },
+    {
+      "name": "Upstash",
+      "url": "https://upstash.com/",
+      "description": "Serverless Redis 与 Kafka，按请求计费。"
+    },
+    {
+      "name": "Turso",
+      "url": "https://turso.tech/",
+      "description": "基于 libSQL 的边缘 SQLite，支持多副本就近读。"
+    },
+    {
+      "name": "Fly.io LiteFS",
+      "url": "https://fly.io/docs/litefs/",
+      "description": "SQLite 的跨节点复制方案，边缘部署常用。"
+    }
+  ]
+}

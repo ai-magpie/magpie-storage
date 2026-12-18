@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import realConfig from "../../config.json" with { type: "json" };
 import { normalizeConfig } from "../lib/config-schema.ts";
+import { interpolate } from "../lib/i18n.ts";
 import { renderIssueForm, renderReadme, type RenderInput } from "../lib/render.ts";
 import type { Config, Section } from "../lib/types.ts";
 
@@ -33,8 +34,9 @@ test("渲染生成标记、目录、分类与工具", () => {
   assert.ok(md.includes(`# ${baseConfig.site.name}`), "README 标题应取 site.name");
   assert.match(md, /- \[工具\]\(#工具\)/);
   assert.ok(md.includes("- [A \\[beta\\]](https://example.com/a%28b%29) — 示例工具。"));
-  /* 维护信号：收录总数来自数据本身 */
-  assert.match(md, /收录 1 个工具/);
+  /* 维护信号：收录总数来自数据本身；文案取自 config，避免测试绑定具体措辞 */
+  const stats = interpolate(baseConfig.messages["readme.stats"]!, { count: 1 });
+  assert.ok(md.includes(stats), "README 应包含由数据算出的收录总数");
   assert.match(md, /## 贡献/);
   assert.match(md, /## 许可/);
 });

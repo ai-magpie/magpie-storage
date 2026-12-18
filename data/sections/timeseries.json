@@ -1,0 +1,107 @@
+{
+  "id": "timeseries",
+  "title": "时序数据库",
+  "description": "高频写入、按时间聚合与降采样，监控与 IoT 的存储层。",
+  "items": [
+    {
+      "name": "InfluxDB",
+      "url": "https://www.influxdata.com/",
+      "description": "最广为人知的时序库，生态与采集工具链完整。"
+    },
+    {
+      "name": "TimescaleDB",
+      "url": "https://www.timescale.com/",
+      "description": "PostgreSQL 的时序扩展，SQL 与生态零学习成本。"
+    },
+    {
+      "name": "QuestDB",
+      "url": "https://questdb.io/",
+      "description": "列式时序库，写入吞吐高，支持 SQL 与时间序列函数。"
+    },
+    {
+      "name": "TDengine",
+      "url": "https://tdengine.com/",
+      "description": "国产时序库，一等公民的超级表模型，压缩率高。"
+    },
+    {
+      "name": "VictoriaMetrics",
+      "url": "https://victoriametrics.com/",
+      "description": "兼容 Prometheus 的时序库，资源占用低、查询快。"
+    },
+    {
+      "name": "Prometheus",
+      "url": "https://prometheus.io/",
+      "description": "云原生监控的事实标准，内置 TSDB 与查询语言。"
+    },
+    {
+      "name": "Thanos",
+      "url": "https://thanos.io/",
+      "description": "给 Prometheus 加长期存储与跨集群全局查询。"
+    },
+    {
+      "name": "Grafana Mimir",
+      "url": "https://grafana.com/oss/mimir/",
+      "description": "水平扩展的 Prometheus 兼容长期存储。"
+    },
+    {
+      "name": "Grafana Loki",
+      "url": "https://grafana.com/oss/loki/",
+      "description": "只索引标签的日志存储，成本远低于全文索引方案。"
+    },
+    {
+      "name": "Apache IoTDB",
+      "url": "https://iotdb.apache.org/",
+      "description": "面向工业物联网的时序库，端边云一体。"
+    },
+    {
+      "name": "GreptimeDB",
+      "url": "https://greptimedb.com/",
+      "description": "统一指标、日志与事件的时序库，存算分离。"
+    },
+    {
+      "name": "OpenTSDB",
+      "url": "https://opentsdb.net/",
+      "description": "基于 HBase 的老牌时序库，大规模部署经验多。"
+    },
+    {
+      "name": "Graphite",
+      "url": "https://graphiteapp.org/",
+      "description": "经典指标采集与绘图栈，Carbon 加 Whisper 存储。"
+    },
+    {
+      "name": "InfluxDB 3 Core",
+      "url": "https://www.influxdata.com/products/influxdb3-core/",
+      "description": "基于列式引擎重写的下一代 InfluxDB，开源可自建。"
+    },
+    {
+      "name": "Timescale Cloud",
+      "url": "https://www.timescale.com/cloud",
+      "description": "托管版 TimescaleDB，附带压缩与连续聚合。"
+    },
+    {
+      "name": "Amazon Timestream",
+      "url": "https://aws.amazon.com/timestream/",
+      "description": "AWS 托管时序库，按写入与查询计费。"
+    },
+    {
+      "name": "Azure Data Explorer",
+      "url": "https://azure.microsoft.com/products/data-explorer/",
+      "description": "微软的时序与日志分析服务，KQL 查询性能强。"
+    },
+    {
+      "name": "CnosDB",
+      "url": "https://www.cnosdb.com/",
+      "description": "国产开源时序库，主打易用与高压缩。"
+    },
+    {
+      "name": "KairosDB",
+      "url": "https://kairosdb.github.io/",
+      "description": "基于 Cassandra 的时序库，写入扩展性好。"
+    },
+    {
+      "name": "M3",
+      "url": "https://github.com/m3db/m3",
+      "description": "Uber 开源的分布式时序库，指标采集与查询一体。"
+    }
+  ]
+}
